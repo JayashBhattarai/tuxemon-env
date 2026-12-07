@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==75.3.2", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuxemon-env"
+version = "0.1.0"
+description = "Reproducible open-roster Tuxemon battles for planning and reinforcement learning"
+readme = "README.md"
+requires-python = ">=3.8,<3.12"
+license = {file="LICENSE"}
+dependencies = ["numpy==1.24.4", "gymnasium==0.29.1", "pettingzoo==1.24.3"]
+
+[project.urls]
+Repository = "https://github.com/JayashBhattarai/tuxemon-env"
+
+[project.optional-dependencies]
+benchmark = ["torch==2.4.1"]
+test = ["pytest==8.3.5"]
+
+[project.scripts]
+tuxemon-reproduce = "tuxemon_env.reproduce:main"
+
+[tool.setuptools.packages.find]
+include = ["tuxemon_env", "tuxemon_env.*", "tuxemon_env_engine", "tuxemon_env_engine.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+tuxemon_env_engine = ["element/*.json", "data/raw/*.json", "engine/upstream/*.json", "engine/upstream/LICENSE"]
+tuxemon_env = ["assets/*.pt", "assets/*.json", "assets/ATTRIBUTIONS.md"]
+

@@ -1,0 +1,1 @@
+Pinned Tuxemon source and adaptations are documented in the project docs/benchmark.md and NOTICE.md. The manifest records hashes before the standalone package namespace was applied. The verification script normalizes that import prefix.

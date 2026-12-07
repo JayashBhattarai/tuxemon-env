@@ -1,0 +1,2469 @@
+{
+  "revision": "9e6258ff726b786040a267e8bdbbf037b560285e",
+  "python": "3.12.16",
+  "cases": [
+    {
+      "name": "entry_ko/harpooned/side0/chain1",
+      "seed": 7,
+      "turns": 1,
+      "differences": [],
+      "choices": [
+        [
+          "skip",
+          "ram"
+        ]
+      ],
+      "ended": false,
+      "fixture": {
+        "teams": [
+          [
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ],
+              "hp_fraction": 0.01
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ],
+              "hp_fraction": 0.01,
+              "status": "harpooned"
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            }
+          ],
+          [
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            }
+          ]
+        ]
+      },
+      "trace_sha256": "1965efdeccb7401107712f235dbf9045a5888e048df22fdc3eead2595fcb56d9",
+      "official_trace": [
+        {
+          "monsters": [
+            {
+              "slug": "aardart",
+              "hp": 3,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 3,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [
+                {
+                  "slug": "harpooned",
+                  "lifecycle": {
+                    "duration": 0,
+                    "max_stacks": 5,
+                    "turn": 0,
+                    "stack_level": 1,
+                    "use_counter": 0
+                  },
+                  "linked": null
+                }
+              ],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "active": [
+            0,
+            3
+          ],
+          "pending": [],
+          "ended": false,
+          "money": [
+            0,
+            0
+          ],
+          "hit_rolls": [
+            0.32383276483316237,
+            0.15084917392450192
+          ],
+          "order": []
+        },
+        {
+          "monsters": [
+            {
+              "slug": "aardart",
+              "hp": 0,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 0,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [
+                {
+                  "slug": "harpooned",
+                  "lifecycle": {
+                    "duration": 0,
+                    "max_stacks": 5,
+                    "turn": 0,
+                    "stack_level": 1,
+                    "use_counter": 0
+                  },
+                  "linked": null
+                }
+              ],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    1,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "active": [
+            1,
+            3
+          ],
+          "pending": [],
+          "ended": false,
+          "money": [
+            0,
+            0
+          ],
+          "hit_rolls": [
+            0.12633089865085956,
+            0.7048169228716079
+          ],
+          "order": [
+            [
+              0,
+              "skip",
+              0
+            ],
+            [
+              3,
+              "ram",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "entry_ko/spiky/side1/chain1",
+      "seed": 7,
+      "turns": 1,
+      "differences": [],
+      "choices": [
+        [
+          "ram",
+          "skip"
+        ]
+      ],
+      "ended": false,
+      "fixture": {
+        "teams": [
+          [
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            }
+          ],
+          [
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ],
+              "hp_fraction": 0.01
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ],
+              "hp_fraction": 0.01,
+              "status": "spiky"
+            },
+            {
+              "slug": "aardart",
+              "moves": [
+                "skip",
+                "ram"
+              ]
+            }
+          ]
+        ]
+      },
+      "trace_sha256": "d3a758fc90b3beb2b8f338b0ffeea8e10db3127cb53f30abbe7958403e5e192f",
+      "official_trace": [
+        {
+          "monsters": [
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 3,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 3,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [
+                {
+                  "slug": "spiky",
+                  "lifecycle": {
+                    "duration": 0,
+                    "max_stacks": 5,
+                    "turn": 0,
+                    "stack_level": 1,
+                    "use_counter": 0
+                  },
+                  "linked": null
+                }
+              ],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "active": [
+            0,
+            3
+          ],
+          "pending": [],
+          "ended": false,
+          "money": [
+            0,
+            0
+          ],
+          "hit_rolls": [
+            0.32383276483316237,
+            0.15084917392450192
+          ],
+          "order": []
+        },
+        {
+          "monsters": [
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    1,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 0,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 0,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [
+                {
+                  "slug": "spiky",
+                  "lifecycle": {
+                    "duration": 0,
+                    "max_stacks": 5,
+                    "turn": 0,
+                    "stack_level": 1,
+                    "use_counter": 0
+                  },
+                  "linked": null
+                }
+              ],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "aardart",
+              "hp": 342,
+              "max_hp": 342,
+              "level": 50,
+              "stats": {
+                "armour": 342,
+                "dodge": 342,
+                "hp": 342,
+                "melee": 456,
+                "ranged": 228,
+                "speed": 342
+              },
+              "types": [
+                "normal"
+              ],
+              "statuses": [],
+              "out_of_range": false,
+              "charging": false,
+              "locked": 0,
+              "confused": false,
+              "plagues": {},
+              "moves": [
+                {
+                  "slug": "skip",
+                  "power": 0.0,
+                  "accuracy": 0.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [],
+                  "cooldown": {
+                    "duration": 0,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "slug": "ram",
+                  "power": 1.5,
+                  "accuracy": 1.0,
+                  "potency": 0.0,
+                  "healing_power": 0.0,
+                  "types": [
+                    "normal"
+                  ],
+                  "cooldown": {
+                    "duration": 1,
+                    "remaining": 0,
+                    "frozen_turns": 0,
+                    "haste_turns": 0,
+                    "shield": false,
+                    "charge": 0,
+                    "locked": false,
+                    "delay_turns": 0,
+                    "multiplier": 1.0,
+                    "min_remaining": 0
+                  },
+                  "counts": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "active": [
+            0,
+            4
+          ],
+          "pending": [],
+          "ended": false,
+          "money": [
+            0,
+            0
+          ],
+          "hit_rolls": [
+            0.12633089865085956,
+            0.7048169228716079
+          ],
+          "order": [
+            [
+              3,
+              "skip",
+              3
+            ],
+            [
+              0,
+              "ram",
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "total": 2,
+  "failed": 0,
+  "compared_turns": 2,
+  "format": {
+    "team_size": 3,
+    "active_per_side": 1,
+    "level": 50,
+    "items": false,
+    "tastes": false,
+    "ivs": 0,
+    "training_points": 0
+  },
+  "scope": "Actual official Monster, Item, Technique, Status, CombatSession, CombatMachine and CombatState methods. Presentation callbacks complete synchronously; XP/rewards disabled to keep fixed levels. Snapshots are taken at decision boundaries and outcome detection, before end_combat/overworld cleanup.",
+  "randomness": "Both engines use the same initial seed and seed + turn_index*1009 + 1 for each turn. The reference chooses legal scripted actions first; exactly those actions are replayed locally. Automatic policy selection uses a separate RNG.",
+  "official_sources": {
+    "tuxemon/ai/ai.py": "7ede09d201f75e978b5ef6c19ff21de1a7c314a08170fae7cbcc2380723f49b7",
+    "tuxemon/ai/decision_strategy.py": "9c2d5080f955e6f1a053f04b08dbec0a49c5f0dad2d58fe1e0edf67fdb5b4990",
+    "tuxemon/ai/manager.py": "48643e2a83c98610588596faf927b577b3b70d89750316dcfa57591ef55584f6",
+    "tuxemon/ai/opponent_evaluator.py": "0bca946dc801007bc6f80d78d461558c933062252de858dd009b99b56a4d2361",
+    "tuxemon/ai/technique_tracker.py": "5776ccd275c4bb694257fb5771b1c14a3f8501cb44d6139739db59055b0e3d9e",
+    "tuxemon/animation.py": "e38943f45188ba6202059fb5be0a61f9e2b5e7f886ad6e6c940615c54dfb2410",
+    "tuxemon/animation_entity.py": "047aa124117b4660176465c25186394418723bbbc357e0e015e362e611456dd1",
+    "tuxemon/battle.py": "77519071dad6721e0c7b5f46e21bf95d3d8ff0dea4044806f2d3df0b0d2f0760",
+    "tuxemon/boxes.py": "fd5f51d62922d928d4ef598b00fb2faebc107cc05f7e5056d2194b73d1fcf4b6",
+    "tuxemon/camera/camera.py": "48c6c3d71a32c28442faea127330e286c61f57ae7f483b5b8a85cb7ca53aa812",
+    "tuxemon/celestial_handler.py": "b673e7fa2b885bf704ffb8de3c94ae51d85d3a3fe7306231ebdcfa6b146fd6cc",
+    "tuxemon/combat/action_queue.py": "1dd3a3e58814282aabb71054ca8040bf6a85cc96f6a1ec70294739b6db5af469",
+    "tuxemon/combat/combat_context.py": "594cdcb3f8bd72a6852c3f1a1ffeb0a9cd3cbd63ea94ae198ce889b615c4f803",
+    "tuxemon/combat/damage_tracker.py": "370556c821817bd916329a59602611b5f68509bec83c76e26666fa6268084a6f",
+    "tuxemon/combat/experience_strategies.py": "cde818496784fb50b7a9dc12109dfd2b4f1eb709a828ccdbe0ee7841cbc5c305",
+    "tuxemon/combat/field_monsters.py": "ae4ac0d60d00325bad5b8616ffdf7f1ddf93f63c52cb35e877d0a520de8a4407",
+    "tuxemon/combat/machine.py": "1147299bbd8119dc03eaeb70cf207f43606f3679c955673d2587273e5aa0659e",
+    "tuxemon/combat/money_strategies.py": "c8a233aaf7af64ef4200e7acb07b0ee389d17d941ba0d19e3cc6acf5c51f0ced",
+    "tuxemon/combat/reward_system.py": "4d3213011b4d89c9863a953c54ad02131b5abe63936f0531bffa1ff08dfb0441",
+    "tuxemon/combat/session.py": "3d3134cbd2bb87e10f4f270b4df021c2b1aab1d657d826b0b260d5ed4ae8d7fb",
+    "tuxemon/combat/sort_manager.py": "6338035fe8c2ef1c201ccd77d0ce813023597cca5e90fb5ea9ef5db9c2ec696d",
+    "tuxemon/combat/utils.py": "5458c138fc9248a6aceaefa983efa56d1f478e5f0a6890b724e7e194557b3ef1",
+    "tuxemon/compat/__init__.py": "8684f72d5f7b83454535edc5468747ef234a633dba8c7fec8491ca1026817b71",
+    "tuxemon/compat/rect.py": "30b83bdaaf2158a5bd14246f57118cea6f6e26232ed30c5a993d4c649717970a",
+    "tuxemon/config.py": "d1b0f2d16075c73d47ac938f7d9cc4cd42a3a81c75db4ed4e2dc6f9c21b50adb",
+    "tuxemon/constants/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/constants/asset_loader.py": "fc7ab747f149646a3289ef632435ae227beb2e05c987fbecf77d7f81995e3df6",
+    "tuxemon/constants/paths.py": "19805dfe7694f51ce5623897474e8ffe9bc29f7d458fb5088061718ab97742b7",
+    "tuxemon/core/active_effect.py": "d26bdb248508c28eb1171dcb6e4af64004289a86f39a2ec00ec6fa1749f1e823",
+    "tuxemon/core/asset.py": "62e92355ac424acc95161eea775667e6f25381edc3cc9eff751da8eeec52b423",
+    "tuxemon/core/conditions/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/core/conditions/base.py": "3630d0d2bad35e461bba199fab9b4df7f0261425f0ecd31b78f45e5b62c2b387",
+    "tuxemon/core/conditions/can_evolve.py": "4ff483726acc10849b4cc869e450fc26402ffbb6a4d256e7eedd3be4fea07140",
+    "tuxemon/core/conditions/current_hp.py": "6367f73418a37467143b69ca8a9fbd788215f93c23203a198d546b9503241b60",
+    "tuxemon/core/conditions/facing_sprite.py": "0c9f1fd2db554d0c3f16e1de974240935d8a8b0e830e8a76d12fa5d1e1d67d5d",
+    "tuxemon/core/conditions/facing_tile.py": "e8b074d1a42e1370e414289ac997f02bada392828789113a81dab18f9427c20a",
+    "tuxemon/core/conditions/has_evolution.py": "b512733fcdd7874a30500d963bd8df104691d4899f00031578f92a0ab7fdc2a3",
+    "tuxemon/core/conditions/has_path.py": "2aa2e16fbd457e2007a95c8589c6cfc87255315a8390ebbb278bcb24ac2cbc48",
+    "tuxemon/core/conditions/has_status.py": "ec2af120ef3041ddea6937b2d2bf87497897702977c036e4fd250390e1f0a13f",
+    "tuxemon/core/conditions/has_tech.py": "6f7353d89069f0bc7b872d611e81a480cc33b749c03a936a0959f6ee4c371898",
+    "tuxemon/core/conditions/has_tp_room.py": "61c0619d76b8c84c72678bbec883ae71afa495fbda62bf0266af4ec5c5904583",
+    "tuxemon/core/conditions/location_inside.py": "4ebcb16459e9ced428eeee6b79375a27300840f5fe7d6fedcbcf52fca85e31e1",
+    "tuxemon/core/conditions/location_type.py": "a27a53b5b0835b326429ced3be4d7388a4994f8b44922e0e25e3a387528dd64e",
+    "tuxemon/core/conditions/status.py": "78ae0d9d98630faba222a29cc54b69b928ce3c273d34bf17b89e3e3b22c8ca57",
+    "tuxemon/core/conditions/variable.py": "ceae9425e1221172db7e699b820443135dd84295b79b5bc212070eb6d4b1bc00",
+    "tuxemon/core/conditions/wild_monster.py": "53ee8021b320d9b3577527634228361a400148588b08051c564a08e9f3618c83",
+    "tuxemon/core/core_condition.py": "9cf3d7adfc0035ab68c99b6bfbf6d88700ac528dc35e12a02422f7937e966b84",
+    "tuxemon/core/core_effect.py": "1aa9ca198daeedb4ba3bc289f794bcf144463b1a35658880ebc37d1455c60fac",
+    "tuxemon/core/core_manager.py": "25d22cdfcdb93e18ab858e2493cce11d5b0decf593f0754778999e43c41485f7",
+    "tuxemon/core/core_processor.py": "dca90dcce3b501093b053aede92eb0ef2ef0c21457cdeb24336fe1adc062876d",
+    "tuxemon/core/effects/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/core/effects/appear.py": "119392524fc9f14f4d0a2a688950662d0e7f9a57f6f99e285d3fa99a4db7cfd9",
+    "tuxemon/core/effects/bivouac.py": "a43170ee09eb341b4fab2f244af2b366eff83e71f289818b3695e1185f1cedab",
+    "tuxemon/core/effects/bond.py": "0a889c57dcf6929e7316739cb03daa50b8fd30a47c94147af0f7934d62e0d943",
+    "tuxemon/core/effects/buff.py": "a6a52178b33ae0550255249574025654341500431161f2cf1ab7122b56e590b0",
+    "tuxemon/core/effects/burnt.py": "3dcb57fb7d78505b2e1b2853983fb2e22e4a9e57dba63ce8f608dc241ac5a943",
+    "tuxemon/core/effects/button_lock.py": "10b6815b42bed7b5d04205ac3c12f35bcc24dec6f10d3691800b86a0be72781a",
+    "tuxemon/core/effects/capture.py": "c031baebf09af5775b9d0426b1c05dbb0529fe44b3e9e109d482f8097bb2f4fa",
+    "tuxemon/core/effects/capture_combined.py": "f1cabe14dfda7d57fb7b6d5aff0c29375160ccc31f72584876acbe27d9a591d8",
+    "tuxemon/core/effects/change_stat.py": "f408a39db3ef110987d5f9265ee159bf73b39d50e567054ae96caad5a507179e",
+    "tuxemon/core/effects/charge.py": "ba7f8c18d1a7bf47a1b6d5fc48a6f9e514a2dca475a45fbf839d3147bb3aeffc",
+    "tuxemon/core/effects/chargedup.py": "a200e21554c87862edb0d32b092c0e273928ac4e8878e28e4c7069ed438869a1",
+    "tuxemon/core/effects/charging.py": "763ff68333526bdb281ad578608c6d7b16a16e002953ed739c9f368e9d7b64d1",
+    "tuxemon/core/effects/charmed.py": "30731cd6d97287ed3916211234f2e27653ad196b4b99242dfbe7bbb5a9b57cc2",
+    "tuxemon/core/effects/confused.py": "3dd17f6799854ebbeb06029dff69017ed4fac60fafdf39b1bd12015ae1d8216c",
+    "tuxemon/core/effects/cooldown_balance.py": "13e968b4276571ffee19ceba786019c9b2015cb45bf104cb293cc39c3db7e8bc",
+    "tuxemon/core/effects/cooldown_charge.py": "29c0eb57f3da36679d1b4b7dcd7817a06b72202e0e4ef595e5fde87b93317f72",
+    "tuxemon/core/effects/cooldown_delay.py": "fd191c022a4aaeeb18adff4c053da958c2e162a1de4ef016f921781c66c8c415",
+    "tuxemon/core/effects/cooldown_freeze.py": "a742595b8953179c5d49d9377dc3c5f86774a00617d8ec3d280f2d92b1cef917",
+    "tuxemon/core/effects/cooldown_haste.py": "b12ddb7517c81f29c5d8983e236f06c687465cc07fbb4ba537f1d4f64822c9a6",
+    "tuxemon/core/effects/cooldown_lock.py": "2060f9aaf7fa43a43778d363efc63c5fac476846723087c236787150be84e326",
+    "tuxemon/core/effects/cooldown_minimum.py": "ee2a9ed95f1c18b0695289012fe3c2b2eb868a606afe0ac1d782e8e7d4538091",
+    "tuxemon/core/effects/cooldown_modifier.py": "e63930d22a258c67a89a4265f111fc78d1e2bb521794a59c05a3bca4fab8127b",
+    "tuxemon/core/effects/cooldown_multiplier.py": "94ebfa7dd261a414e94d280257bfc3e6ab8e64519475029d90afd7f4a2c93f96",
+    "tuxemon/core/effects/cooldown_overheat.py": "64495ce4ff42de768860c76626c2b7621fd7af1311e4547866f7ee42bec1561c",
+    "tuxemon/core/effects/cooldown_shield.py": "2cea03c6ce2daa436c396c7f84abc90f4a5a0771b31ec4c1cfc3ee5a9ed8bfe9",
+    "tuxemon/core/effects/cooldown_swap.py": "cfab9a9829d5060ca8044cda89f670d6b58ddd9cfbc7279635cca5f496fd74c7",
+    "tuxemon/core/effects/damage.py": "c4c44f114779406ccc1d7b1e750612a15c4cd78b509d19754e4066295badea88",
+    "tuxemon/core/effects/die.py": "6d56d74fb5ab9daaa1eddad88852bbf384634371d8dd52b83ec57c06e05950c3",
+    "tuxemon/core/effects/diehard.py": "8fcf45c5004e0e92299df70277ca891f9b766013514c9498bf29df5e039aeca1",
+    "tuxemon/core/effects/disappear.py": "f58cb4ec66143463b5556698778a3d29c15772b7147a29346f13b23b5e9bcb2a",
+    "tuxemon/core/effects/drone.py": "923bb0442f172507ba571c6622f330d8d7c92317a18fa2157e87a35f87538f46",
+    "tuxemon/core/effects/elemental_shield.py": "7cf2a5a6e272ec6f3a894458482b658e55e97294362fd2d704494076692d639c",
+    "tuxemon/core/effects/empty.py": "0a5103b854275f56428181266f6b372055a7b7f3da1755f2d916e239ab7c196d",
+    "tuxemon/core/effects/evolve.py": "ec849329189b2467acbeceb0c129508db5c5a2ca30621591426ed63f8b981dc5",
+    "tuxemon/core/effects/exhausted.py": "5001bf90a53baa8f1a06f9d9b133bf1dedc2d6c03ca29d53cb08df98a1e576b1",
+    "tuxemon/core/effects/feedback.py": "343ffaf347654e3bc9cf0dd504d4ba8c766e10c66852e25cc3e753a1f712fac8",
+    "tuxemon/core/effects/festering.py": "f766072a083cf9b922bb20653d745546396de7e956c26fd091bbba05a4e72a9e",
+    "tuxemon/core/effects/fishing.py": "39e23ff41c268395a89cd6c9afea830de8ca99410c2e045bf067d131faab1da7",
+    "tuxemon/core/effects/flinching.py": "6d983cb3b91d74e635a05cf4cae98e7897553d1964be872b3b580f061139aff7",
+    "tuxemon/core/effects/food_preference.py": "55f024911fed0cfe8b06c4d4220e09808d1b1d1e34bba35d95c589464ba4ca84",
+    "tuxemon/core/effects/foresight.py": "aa3c1002e2d1724844a91ee66b86a305a81f56498cd0109128e5292e382647e5",
+    "tuxemon/core/effects/forfeit.py": "631ee6efdd7e77ed35447072747f82d0d03d8d6a8386278fb29f643617458801",
+    "tuxemon/core/effects/gain_xp.py": "92cfc434cf98bdf3a6e56935694906ebb91e6549125e79c6409e6caaba41abe5",
+    "tuxemon/core/effects/give.py": "86887e369e0be5a85400576952e01ceb0ac044f846b3d2b91f8da3da26ebf4bb",
+    "tuxemon/core/effects/give_tp.py": "54fb70f73c9b160a174e06d9628c9e69026c4a5dcdee19c56fbce8c410bcce84",
+    "tuxemon/core/effects/grabbed.py": "deb33acd4fd8edd98605463684c924f47fb66198dee678533066c4eb2be090f6",
+    "tuxemon/core/effects/harpooned.py": "40456e5a33e9ba7bab6a57fea907d252d8ec08bc3d3b2d43b0d1ebaf18c7ecbb",
+    "tuxemon/core/effects/heal.py": "3ccd7ab684c66e23ba684f9772b761286953959ca75ec3fef3270c79896fe09d",
+    "tuxemon/core/effects/healing.py": "3735e0321fe369fa8e8ed6a66b50dbbb820c3eb15739412344569757dfe4ece3",
+    "tuxemon/core/effects/learn_mm.py": "d982ff82a20cf010dbe966fe23494e8daafe27d6e422c77bb65cd914bb3c29ea",
+    "tuxemon/core/effects/learn_tm.py": "63fc625e4dc6c3347ed27b0b717c850f70429582074f5cfa43209a543c454782",
+    "tuxemon/core/effects/life_share.py": "7e7928b5bf67244d17a388e8d5da70c65f7bdf5c80476100b47a94bbdebc6852",
+    "tuxemon/core/effects/life_swap.py": "d60fa018e98a9bc1633658f4897e422d63497dfd94dceb874044f98ed6c51ea0",
+    "tuxemon/core/effects/lifegift.py": "99871bb98bb168eb6d300c96ce890902dfa755cc22863813cb4b8c7adb2d60cd",
+    "tuxemon/core/effects/lifeleech.py": "710dae42fcd797826baf19b4b58ab8e67eaf0b579c4cc78202935e9b953b14f6",
+    "tuxemon/core/effects/lockdown.py": "deca99fcbf2a28c26352a148650f8f42d357246a4d3d449d9ca60caa1223c65c",
+    "tuxemon/core/effects/locked.py": "ef02e41c1005887d318239babd1f3f0340aafe9c033c4ba9dc4ccb25d9561e21",
+    "tuxemon/core/effects/mirror.py": "b98d277548dc2c2e74c9222625f0a96b6a368ea43a58bc65ff2a7220d5d8c2a3",
+    "tuxemon/core/effects/money.py": "6357432104a8b3bbb6fad4799b73a57f1272700dc5dffcd7bb238ae03f7a45e3",
+    "tuxemon/core/effects/move_type.py": "b395d9a10b60ba8b4a45e312bca69c3c13c51fe36df9091f571866bd050d37d3",
+    "tuxemon/core/effects/multiattack.py": "d593b430be4dacfad766ebba886e6d69890f3ae69f7a599290de092e70fe609b",
+    "tuxemon/core/effects/noddingoff.py": "67d98ed3afd9647efc78a762c8e1c0809a8ef93a3c4409c96a7c8085b7e12d71",
+    "tuxemon/core/effects/park.py": "fe6a69707ead6bbde3744f1e06dd6cfef79c60e696f6911e02d819217e628e10",
+    "tuxemon/core/effects/photogenesis.py": "93f1a0b4c769a37a1fcc1f344a6147721d139e5e9f16b0272a28b20c7b8c17fb",
+    "tuxemon/core/effects/plague.py": "a4b82c96214b1a3b7fbde545c1b5571511eb464941538b08a3b3271947180684",
+    "tuxemon/core/effects/poisoned.py": "6fba40619e6cf67ca2929431d742d5d02436035295e75bec46cb79327f645a5b",
+    "tuxemon/core/effects/prickly.py": "8fb54e831928118b36e1514856dcf279529817673d480022900459945591c34a",
+    "tuxemon/core/effects/prop_damage.py": "6681f133b71efe4344f286833a3ae66787a8603d78c48817c52e543af99aa7a3",
+    "tuxemon/core/effects/prop_healing.py": "3083974949d893bc8a219f4ec05b850e4efb190903c11bd5d9cae0125ab41668",
+    "tuxemon/core/effects/ramp.py": "7f55890bb37f4de3cbc4cb72f0c14bd818633529fc77d56020c6504483e1b743",
+    "tuxemon/core/effects/recover.py": "ccd5c146fd6a80df3e1babddaf79e6490d28b46c0fc1caf86d860effedb9d801",
+    "tuxemon/core/effects/release.py": "56692da02cd1bc9cc632168d0303bef58879eac29a598c8602adfbc2ac93f9f8",
+    "tuxemon/core/effects/remove.py": "720ba52f7842a8f3a50dc51a7f1f86c1e904a15ad68d747dd5f111a4fcf35985",
+    "tuxemon/core/effects/remove_entity.py": "1bfc9c7dc288eff2e719077ad2d0a9134517cec1db44837a0fdf501ef7a007d9",
+    "tuxemon/core/effects/repellent.py": "5758374ad1aa14eb36b0865216c9d194a2781a725e3565bd6c55545f04013c2a",
+    "tuxemon/core/effects/restore.py": "50810026f034e2ca16ba811cb87212a724e1bed516467407c16e9b0db43f35bc",
+    "tuxemon/core/effects/retaliate.py": "f5c1ae892128d921108d04bccaadb21af3794e32030ef2bfc27e56ce0cd50a59",
+    "tuxemon/core/effects/revenge.py": "60bffe21196ef19a42ce2df2fea88bf11bc4616c72f8694705d06f35e4904dbc",
+    "tuxemon/core/effects/reverse.py": "64094e198b09a2855cf497fbf78afbe7ba8f6ae8c0c1310ce37ba0e301d22ab4",
+    "tuxemon/core/effects/run.py": "0080790142c5de40964ed416e71d4d537fcd5aafa8f78047897ac7e8ec9787d8",
+    "tuxemon/core/effects/sacrifice.py": "4599ae856fc50234b7580e94ac90189f4cf5fd804f7f56de229e283da094e5f2",
+    "tuxemon/core/effects/scope.py": "124fb98ed029aab1e921b9e6862e0b8a7f2d73febdae6c9d7da5139fcd3408b4",
+    "tuxemon/core/effects/spiky.py": "2e12afbb006fe8609402cbcf55f8d0e5b8bcebb07605ebd69eca766611c3c14e",
+    "tuxemon/core/effects/splash.py": "9d5d5724c9c3b48dd968347b408055604992632cb2ecbfbd3bfa0467863183da",
+    "tuxemon/core/effects/statchange.py": "b4c42ccd59bddbeb2193f9a1f181ba7fbdc60ee428acedb139b84ce4b01f7c6c",
+    "tuxemon/core/effects/step_damage.py": "c383dcbd9f08ac93224d657eede7fdbc7bc91b1a4afaaa179fb1f49068dfe3d6",
+    "tuxemon/core/effects/step_healing.py": "877d12bfe8814def4139282209f412bca36a209279a05e334a6d140fd52cdab0",
+    "tuxemon/core/effects/stuck.py": "5d231c7dfdf2c96a7087f43db715bf306057ef5d84d76bc7238912a976f0e4b8",
+    "tuxemon/core/effects/swap.py": "a2f938909f26805bb3ad6e247364560d4c9e279f471fd2b0ffd468ea1673f118",
+    "tuxemon/core/effects/swap_out_lock.py": "e9dacc2a25cb4f9d007d4f5f9b5530b8f0bb0aa893a1b5fd1ff989411d6bda89",
+    "tuxemon/core/effects/switch.py": "cd4560b18ba272bb946ea46ccd2033517a2055782aec26b164fd368d829008a5",
+    "tuxemon/core/effects/switch_type.py": "a74909a90d0f97b6830544d8f269947a5db93ffa2b5860d709e5087335100aea",
+    "tuxemon/core/effects/teleport_item.py": "934fcff2772aeb11943eb3f4432fe8d2a945bc991518fb3d2164635b22cf63ee",
+    "tuxemon/core/effects/transfer.py": "5140e3926ae3289522e50f9952d98e8cc3a77bcdaca5dd252090324cf8949a74",
+    "tuxemon/core/effects/trap.py": "f10ecace186e9d74cce761373955eda6d0ba384c92f6b62fcd94febccc0efb30",
+    "tuxemon/core/effects/wasting.py": "a3ff244664a4a8488cd6a36a944d7cc3f9f07d2a704ccc2153ea73ce15d14f8c",
+    "tuxemon/core/effects/wild.py": "8bcae39bbbfc91099054100af765e9cda86cd0ade5fc82c1d12868e4a396f54c",
+    "tuxemon/database/bootstrap.py": "3f0139a40834b87815366dd9ded360a89af08d50c9906cd31269cd9e2f6f543e",
+    "tuxemon/database/config.py": "eeb7ff0aaf50cfba61c1593dc3782f69e8ae8db58ea1b570910d434e53d39f89",
+    "tuxemon/database/data.py": "54898a93a8fb977a122aaeba62f9f1cc27037a0c6b2da87ecb5a566adf0508db",
+    "tuxemon/database/loader.py": "22c32694bc4e27e12f6cb89be0837932302664d76bc5aec7e32073bb8c7bb189",
+    "tuxemon/database/management.py": "138ab83a7be6ca7d75dc9a1220c353255da0c9e32b8805ed53761203784202e0",
+    "tuxemon/database/query.py": "2996643cd0bba1938793cc8775a923fddc75b6b4a44c635ca98543378b336dc1",
+    "tuxemon/database/registry.py": "4c2941f57c9febb8b2897e081d20bfa09be2a8e71912b02f3626f352b0fddbd6",
+    "tuxemon/database/rules.py": "6a75981d07f1097aee9f3fac9bf0ebb13c594110788922118818ab8ce59d7919",
+    "tuxemon/database/runtime.py": "0232d843cb2b9dd4eb0793458dc09eb2fc671f126184f040cb417fadafc95267",
+    "tuxemon/database/utils.py": "5c75b1150ec5f42b353d90ff7240dbd0afb22b816e743a86a637c2a4621afa4e",
+    "tuxemon/database/validator.py": "7b59476bcb7db45a30fbee2c7d65cffa4cc8d8736e3695bd59f09af922f420b3",
+    "tuxemon/database/yaml_utils.py": "f3ee33fc452c0523811dd3a69434a82cb6ff21d2f10a6a5f0e6da8d8c48b7865",
+    "tuxemon/db.py": "540f316592caac7f959e99a12d20c146f4afeb6f774fee38f6f386fdffbcee9e",
+    "tuxemon/element.py": "3fe66eee7ad63a04bb5d77b9bac9d20dad0340ac0c06b6414d21af54f9fe1892",
+    "tuxemon/entity/appearance.py": "50cef5c773253880c6d0284332538b997c7cc40ff37ad490a15f86dbccf1c7b3",
+    "tuxemon/entity/bag.py": "8cc71c4616bee7fb2dd3bc3308731b140d8ef0385354bf0a411070a4807cfb25",
+    "tuxemon/entity/battle.py": "011915d7ec23f2ef1a02ab02ab22d9569dca00f2c3d45fe31de499b971a4aab9",
+    "tuxemon/entity/behavior/base.py": "6e3e1e52f67b1a21f00955fdeaf2f4ed370cffad1c6a4980df239fd177d21ee4",
+    "tuxemon/entity/daycare.py": "ae744ab5e21afdff3cea6e88c1399ae5c601be12f86afc767503b6948d7ef422",
+    "tuxemon/entity/entity.py": "e10d8a3398544ec9e5a21e324c0fa620ead0780a463893fd3db938390c32388f",
+    "tuxemon/entity/npc.py": "f8cfd229976743db0eed0cde878067211e447e20c9fe090042b940b5df20a9b9",
+    "tuxemon/entity/party.py": "68faf5077e581e5a90864d980f483efddb716139daf61e70c471a8bdc3857538",
+    "tuxemon/entity/party_stats.py": "d7c170318db9a89aea9b3ae465054394409f5623fd85cc052835fc8cfc11d41b",
+    "tuxemon/entity/path/commands.py": "a0503ae13cdeb1001793eb4b218c93774fc5edeb63aa5a01f925f15a2faa65f0",
+    "tuxemon/entity/path/controller.py": "4fc272942df69ce2b7e37434092d1120cdb8d6707b4bdda35fe50e1bcb2ff1d7",
+    "tuxemon/entity/path/path_view.py": "113fbf694556e7c56ca6d83c6906bb4f2b916ca62f31facce185b4c5e28ccc72",
+    "tuxemon/entity/path/policies/animation.py": "23a75b9d43edc0eb96900ed240ce0ff00161a410c181d68f9600db793974dde0",
+    "tuxemon/entity/path/policies/reroute.py": "cf83e02a872ba0a87a729b44ab622d9325a6144342ddbbcf76f749b3a5a29ed6",
+    "tuxemon/entity/path/policies/tile_effects.py": "4642f8227b906748a843168615a06a389c7e19e6c50845176444a8421584bc41",
+    "tuxemon/entity/routing.py": "0f74ea24f7b93b9702321536db6a4dc0a063b17af5fbaa4ba99af8f0b07875d4",
+    "tuxemon/entity/sheet.py": "8e7d4932dacd979f54e5a9749a6e9973eb131c4ab83537d165e1dcd5759fb704",
+    "tuxemon/entity/steps.py": "87b7ab86c3bec34cd380d3f352124e4205ec368707ad81b17b31758fb45dcb90",
+    "tuxemon/environment.py": "8810b5dd19be965f848fe4a8539c2f00ba835d8bac4a0e4ab0be71101ea9e83a",
+    "tuxemon/event/__init__.py": "3d79007eadc1226543e3407bcb276f113b9085f3b1fa519f1483d5289b30d96c",
+    "tuxemon/event/conditions/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/event/conditions/common.py": "ebcae69801592efde81e58bf38b59f881fed0d9da1c12f317b43a4256777e516",
+    "tuxemon/event/eventbus.py": "e72fd1237f519187dc2e0ffb1d94f15ce1209b0e611831fc88146ed87963f473",
+    "tuxemon/formula.py": "90b479be5ecb34d5b57970bef3e48410d27ec21119cc267ac12eb509d01701bd",
+    "tuxemon/fusion.py": "a82ef3caceb7146c4f82a3a3dbd3e28caf7a2de29bc1e3fb7fe741644db3c2c2",
+    "tuxemon/game_variables.py": "972dc237b832b46e05c31ade37ecbbc844c523c640b83bb681fa9f4d7483ae29",
+    "tuxemon/graphics.py": "b00e75c9d0fac6388798f270685986659e83d932ccdae34c6490deb283ec93b9",
+    "tuxemon/item/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/item/durability.py": "718330774a32d5d8b56a138c84929ea761f6051be5a297f4f497b72fc2924f51",
+    "tuxemon/item/item.py": "e52cde520ef5a02ceb72027d2e08139655af94854069e19a58afa32b02297f6c",
+    "tuxemon/item/stock.py": "e76c7781a50ae7c603a115f7d8bed36f37acb49d661d2f934ba0710e7dd867f8",
+    "tuxemon/locale/compiler.py": "e776eee5c0d6a3ab8c6c1f0d1675298bab710b6264a3b4085b2cadd7693af819",
+    "tuxemon/locale/finder.py": "d25549ba05d9cfbdd6c84f4725ebb415b4fc7c95733de1d80536bdc7a0e8a4bb",
+    "tuxemon/locale/locale.py": "871b99f636b2c6bf6a0562dabcd6c146f66db166d9e4b473761d27a35dfc1a0e",
+    "tuxemon/locale/translator.py": "cde633fab89f88833046fde91937d219dd2d1fd903cd2c42184ee05d67f741d2",
+    "tuxemon/map/manager.py": "850de2592aeb4d6a36918ff4e9c7eacaefbd246438820bdc20c4cd2dab0e463f",
+    "tuxemon/map/map.py": "c88ff4d03a3e04f10a363c5f68fee75c6d2bdaa13c358539e0203be1b3f83bfb",
+    "tuxemon/map/view.py": "eb07b9e30e9399a2c2843fd83f615917b3da88dffe857dc09d4cdc902eff0138",
+    "tuxemon/math.py": "d9f7b2b5b57eaf040b1c7f14f59555fc1794b6e74dd56f47a70f25ec051fe4da",
+    "tuxemon/menu/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/menu/controller.py": "c4c82a726c4ac335bf4fd5b82bb10049a8555a15b9af75155614811efdbef9d5",
+    "tuxemon/menu/cursor.py": "b3d1d56ae7a3f63d59352f1a936da2ba9a6d1c062462b7d9ad0abce0ccb1a95e",
+    "tuxemon/menu/events.py": "5a32b635d08a289ca4fb41bf6fa4fbdecccac391d2d999fa10275d49e3311e71",
+    "tuxemon/menu/formatter.py": "9f071935835becfa2b2d2648c1bdcd2faf36d5ebaab765d067aaea21e832bf4a",
+    "tuxemon/menu/grid_index_model.py": "fe8da15ac87800bb0bcc7eeea2ff02dbbfcc8e63bcd910ec9a8830c0d58c3ef2",
+    "tuxemon/menu/grid_layout.py": "1294485f5908f2d923367fe6a8ddde91c19510d74e862697c4ee10229dac568d",
+    "tuxemon/menu/input_handler.py": "440643e57820405e394b86a2160465e31f997ec8a695fec9b40598418cc28141",
+    "tuxemon/menu/interface.py": "08f24479eeabefad1c04de6709ca989b0839a71befe1721db8e2d103595483f9",
+    "tuxemon/menu/layout_engine.py": "f37fea27d26532ffab8fa90492b59a17a84c49237f79b5392e0ccef8d1bbdd9b",
+    "tuxemon/menu/menu.py": "ae4371a83beab2c9c6166cdabb9dd41e2d456c0abe22ff01ce95b13388c83014",
+    "tuxemon/menu/theme.py": "e2cdb02c946b9407499f2f79098b1fb8d687fa55cfa0706b2919e98e556c8b7b",
+    "tuxemon/menu/transitions.py": "432ef91d54003894dc04d9df3fbcb5a75845c8cbb8943f01a061870b3b12ebf1",
+    "tuxemon/mission/controller.py": "51219705f635e9820ecfb8bb2c9680a43ed2e161461b8a6b7705de15bbb94bcd",
+    "tuxemon/mission/manager.py": "f3f4fcfa1864a4686b59ed1d9550c07d2279c56b45e5cac8a76a4d17e98f23c1",
+    "tuxemon/mission/mission.py": "b6d112a1846c4e08d0fa354770ef81f02d8a4758a57eda5c6ea407f754157080",
+    "tuxemon/modifiers.py": "597fc7e6d81c64425e73c4bf327b331edfddd56136898bb3fa1e7f1364be38d4",
+    "tuxemon/money/bill.py": "16089b25f4389a3ed627d421ab76d2ca3f74a86f2dca315ac6a64a4553c00b44",
+    "tuxemon/money/controller.py": "5f577ce2e274b8ef23ed5b17d219758ed2f396e00a06319ef77f90145a01f8ad",
+    "tuxemon/money/manager.py": "caf0c67490a536e4a390c2289e297987c3f628df4327897201fbde27f06b9b62",
+    "tuxemon/money/portfolio.py": "3e9ef4bb162d7460b2986f9270bf93b11d69a170fc7e2fbf09629b11d474d850",
+    "tuxemon/monster/bond.py": "80ed2a89c78e595be8baac637fb2adf827cd447fcbf5ae45d384cfcb272e5fc6",
+    "tuxemon/monster/evolution.py": "d9d863237b540ae428c337f73d46dc2b6129627e722f97cd67785bed2f1b574a",
+    "tuxemon/monster/evolution_conditions.py": "7fccb891a3c1aa171d5f8a631deabbbfab424f1aeb296bedea92b4a62fd944ba",
+    "tuxemon/monster/evolution_registry.py": "808d0e1843d65c808956f96aaa7eb2bce5720a65d94978b2a5aea74d3f42c9cd",
+    "tuxemon/monster/experience.py": "8c24558cb0f1ba9869d9d98087a85b78080557d7f6eb67f890e137a7f85c5072",
+    "tuxemon/monster/filter.py": "b16d2716d653d6fd2d6ceadd5ccae19ee15fc7830901772d8b4af411c0be66cb",
+    "tuxemon/monster/held_item.py": "8fb09cb0cf4c3c948719c8b90d328b0cf916555fdee0ce76bee17bdbd1091511",
+    "tuxemon/monster/listener.py": "fa58ad0c478acf8d01d550dc7d25b8feb4f81843c01eb8ec5088421ffd0813f8",
+    "tuxemon/monster/monster.py": "87c05d674204b94f6853427d981f73a78af031e68ce70114623c0d178fcffb7a",
+    "tuxemon/monster/moves.py": "f3018f758564fc6bc381479af1baf9f7e2417c20b539727f2e7604b22dc4806e",
+    "tuxemon/monster/plague.py": "2cbe8a20ecf067a76a52819f3888fca62a289723b24e6193a8c39c97c08eb08d",
+    "tuxemon/monster/renderer.py": "b2c343212d67569822ca391d2551575342caea63034ea2f743ab9246f123fb1b",
+    "tuxemon/monster/sprite.py": "12d6933aafb91bfe0bbec56d1192143f2147e72d20ccb6ed00c08bdb0b5651cb",
+    "tuxemon/monster/stat_utils.py": "27181798615751bc5a8d17fafc5d508967a1249c94f266d0047efb4404d9f0a5",
+    "tuxemon/monster/stats.py": "3a78673cc01bda2b16c8e386a6e5cb7f91491712a408c127958f4a32bff76ff4",
+    "tuxemon/monster/status.py": "e5add6c56f54018ccd0848be2be84ecae91c320dbb6c6826ab90619424ab3e3c",
+    "tuxemon/platform/__init__.py": "609e83e8c1dee4a33b1f521c344557999030801b921e81c50cddf83faf165f94",
+    "tuxemon/platform/const/__init__.py": "d42dbcc17f421626a8fe659ba9043d1c4399c0f6a9de3917beeec34e940c0ac4",
+    "tuxemon/platform/const/buttons.py": "0e559c7786a51e629d3dc2c62290967abe202c3d944a0151a1dc727f8454f8da",
+    "tuxemon/platform/const/events.py": "a9b6e02a502f2d2f42c68a80cf0a54042a3ffa90040463f28a3e34d02ecdede4",
+    "tuxemon/platform/const/graphics.py": "b299eb072a6ed8d145e74e21c8ba212640e861e0e7c5ab9e069d0b7e2347d6c5",
+    "tuxemon/platform/const/intentions.py": "c433496737c6a3d3261093249518a9e0df94297f4a2124335f5cb3ccfc471077",
+    "tuxemon/platform/const/sizes.py": "bd8d28b73fd772c4b1c379a84bf4f4f8f0fc012589d897953be59451d45d47eb",
+    "tuxemon/platform/events.py": "5a960d3f4ff717a0ca411b05045bff67e4a7b39d9c5267c7dc4c9686f7f73737",
+    "tuxemon/plugin.py": "c010a7282e637e616e48876202727bda3beae4cd476a02232a3df348ff9702de",
+    "tuxemon/prepare.py": "dfad023f89d832519044606d50ff8f429616e4959a9f88925941e2ba334cdbdb",
+    "tuxemon/relationship.py": "aca7c7d5603094d8a2991244be8e58fee1a271ceb1e4df13ef2d8d852a49020c",
+    "tuxemon/save_system/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/save_system/save.py": "b7cc4e604be1a03c14854dcf04ff27913c87c28b31f39c2d47e528aab0339c93",
+    "tuxemon/save_system/save_state.py": "a44a5ab010f8e71589b9e54be810c6b02388224bd98c9398c6e9d58535c1ca52",
+    "tuxemon/save_system/save_upgrader.py": "2301360aa37188a31867e6e93d3f3acc5f827685b64d38c2ec11d7e3a690f794",
+    "tuxemon/scaling.py": "9ec8df7e387ec137fb5969605ea5e5e4b3d155a401b254ffbf26c306824d26f7",
+    "tuxemon/session.py": "f0b9813e2d7c0ce7eba92b275449858551fbbfdda97e05570f9af7dec00877a8",
+    "tuxemon/shape.py": "b6281fc5aaf5e59ca6e44243fc18b2f4152184855688a7c4a8382f58672c51e9",
+    "tuxemon/sprite.py": "a7769f90c756d20171387a1d50f93a3d04e0d84a8c94505bf834f8ed98f48003",
+    "tuxemon/state/animation_group.py": "c808e0919654ba5d538bb6659e558024d1d0f2aa5816e0e066b5afe41347b31e",
+    "tuxemon/state/animation_mixin.py": "b54c0e7b62781fdb433f24d4bf6cdce3a3b8b37499f7ff362eae07c6b86ab4fe",
+    "tuxemon/state/animation_transition.py": "429a6cdb47f9ab3814645616a8dc7f98810f3b4eeef90ef7f95d1aec3a1e17e1",
+    "tuxemon/state/render_mixin.py": "84bd3035516aca03187dd02e4c4df950df0bb17af98cf015b97aec6701242a25",
+    "tuxemon/state/state.py": "775327ad85c49d4ed068ac41948d12afa6f57dcdcb257fead1bf7de7531fd9a7",
+    "tuxemon/states/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/states/combat_animations.py": "e87b6a1a5f111125e794a14c8e2e7899bb83f24cf8d3165e506a07c3e6e5b831",
+    "tuxemon/states/combat_state.py": "627e37546db41bba1e03c64c4936d612fb3a1053d6e66bfecc34ccdbdae3b15b",
+    "tuxemon/states/monster_menu.py": "962a4e2a946b2ab40c322006e30799c032fd7815b168f52907f9e29b8f213c0a",
+    "tuxemon/status/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/status/immunity_engine.py": "4e74ba9282bd1dff21bbf2c5d472c25976b4a1e30b1fd5977277bab7bf9aab3e",
+    "tuxemon/status/lifecycle.py": "b55954d1bc674a43a7683f977b3b5e50683c776b2fe485c550d900f6a8b372f4",
+    "tuxemon/status/status.py": "e3383668699d355516c8a7206ee231454d540a2b6e01a60aca047830bf775587",
+    "tuxemon/status/step_effect_engine.py": "5a07e6d1cf9c5e8f8abdaa60dd538e19805602c6418e4f2b52b1d72c1fbf7b34",
+    "tuxemon/status/transition_engine.py": "35cb281151e3f7a88c09e2cd047402a0d9a488bca8e9715cf177ffa4b1835219",
+    "tuxemon/step_tracker.py": "5860a0e6edf9784a1b3a2eae054b9f28c5c2a754369d5a0b84c75f3d8968956a",
+    "tuxemon/surfanim.py": "248d1be8fb17eea03ee1b32f2e9132535c5b14adfd6a9b2943425c8b98dcf36e",
+    "tuxemon/taste.py": "ef237e2f8632c765d862f99f3f823df75b6b7c2a34e4af56bedfe1887f4e7e3e",
+    "tuxemon/technique/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/technique/cooldown.py": "b0b0b47d5c2825d9b61ec0635871f7f6e2edda8be710726de229129b8e59726e",
+    "tuxemon/technique/stats.py": "89e7601a90279b940d95961ba97b44b33bff8f60cbc9957c0fa01b825abb3b37",
+    "tuxemon/technique/technique.py": "492c6b533473c5db250095b2651a17a78a934cd14b5333470e8629bd1ad88664",
+    "tuxemon/teleporter.py": "9931dd5a8b504991d0262d5a697b509dc5e04f94799e932173b1bb5f627adcaf",
+    "tuxemon/time_handler.py": "6e94d19f2a60403bef9d11b33c75aaa56b591e7c17ab2dc8d33da21a1f1272e9",
+    "tuxemon/tools.py": "84bcd180beb85f6f9653f3f1ae734bf6b5c5aa84b921074ab38616a25addd332",
+    "tuxemon/tracker.py": "57ba4b86da6734c04864cc3cdba1db50f732becb9abf7a0e3a3844bb54fcbb12",
+    "tuxemon/tuxepedia/data.py": "0d33822fc9435fe2d082de8583adbe9b7544895604666b51873f0fb07e286058",
+    "tuxemon/tuxepedia/manager.py": "b3a5d5a3ba8d1c6026f9aab221ebacf0a6dc0eb013bc3bc48ee6de15fe0f1705",
+    "tuxemon/ui/__init__.py": "6c34bb47351e71af4c7ff6d40530e12568729546169eb2a5de55cd1ea5537fe5",
+    "tuxemon/ui/cipher_processor.py": "398c355d0d2477314b2c0493a57cf7af3032b1abdecb9b71d3f1bc3abeccf536",
+    "tuxemon/ui/combat_bars.py": "5e16dd837f1cc9f95d480c7800c76d4c0c9173efd971d01236cea6f07c57bf7e",
+    "tuxemon/ui/combat_hud.py": "9963825419634cd8b8c2da578796241ebe42ad61b4cfed123febab003738b5d0",
+    "tuxemon/ui/combat_layout.py": "08478a6ee2731f33cfae0208cff0414d3dd6c5d104c3ed512acfde701410ed56",
+    "tuxemon/ui/combat_monsters.py": "2073f854a2db37685ede5324e52d5c949061074d2094b30e4f4b371d7fdd5225",
+    "tuxemon/ui/combat_notifier.py": "a9a2e1fa7f8a0ba597f75ecfb371addf13259c2b312ff973b2b201167fea8021",
+    "tuxemon/ui/combat_status.py": "7a87bebf35fa90a9d03e6b518a1cb1db5cc9d9d6a0b97c7d844bbd6c1ac60df0",
+    "tuxemon/ui/combat_swap.py": "dc0280a1a150e942d586ad3eb7ea6eed7407e4a59689697eb40aff0e814355f6",
+    "tuxemon/ui/combat_text_display.py": "05035cac18c550bcd74ddcb21cf39c13d8fde6aefa4bd922a4d22521ac1de2e5",
+    "tuxemon/ui/combat_zone.py": "5ca0a3cf0cccfa5884e6fe9b67d75be081dd706e009ca7965bdb53e90bbfba01",
+    "tuxemon/ui/dialogue.py": "af6dd6db523b1bd43782f486c93b97e92698c037609914bbb4a0f8baa8e79862",
+    "tuxemon/ui/draw.py": "7686e93c61c53b1e9585cbd542df9ce7667aed7f842298fe14790aaae7d526da",
+    "tuxemon/ui/graphic_box.py": "dd3b7ea717bacbce9e9978c000395dc8e0f7652c749d715e7dfee5c062f17e8e",
+    "tuxemon/ui/menu_options.py": "0294f81ed97a0298d849238824f2240392a878808516791d58fcd2fc2e813821",
+    "tuxemon/ui/method_animation.py": "3c1fc0216e51f0764d73e3bba1c6dcd48da30f282e68daee513c9273e94162e6",
+    "tuxemon/ui/text.py": "406de303d7c21f4725e38c0b15b66597d02d74833151a007bc10c087d0756c76",
+    "tuxemon/ui/text_alignment.py": "a748a3c6d059e8a776e20f103c625373a8370da77f2b63b20a7b2b40436b37bf",
+    "tuxemon/ui/text_formatter.py": "c20dba2591fbe482aa311d66f02ee057ec64217a60269f09b13539cf0f5e14c9",
+    "tuxemon/ui/text_paginator.py": "5c283084e199953c515f062f062bd47a8d6c56584b2d427879b921dce068809d",
+    "tuxemon/ui/text_renderer.py": "18dfb329c9d211a17f92af477436a47ee8fd3decdd5b89e29c9c069f2fb92590",
+    "tuxemon/ui/tile_layout.py": "1944f955bf54d16bc0a0f54ab20a4ecdf8998939eb325f704a85d3d5e766d812",
+    "tuxemon/user_config.py": "0ca1267a628d84e98764214926ca68b96dea52df3812de7729b3aaa2d6a7da55",
+    "tuxemon/version.py": "c903ac19a63bb7398b1b2588c22348e15f6f6f64b5a6de2ea077088d9161b858"
+  },
+  "ruleset": "frontier-3v3-l50-v5",
+  "harness_sources": {
+    "compare_official_engine.py": "07ced93f39737e02d609a5739e62eb5484db19c18ca6db4b6146116dcb464251",
+    "reference_engine.py": "1e2e323cc16a1754fcb949bc19a7615d5ea0dae5e4e82e79b8bffce13794e79e",
+    "item_comparison_cases.py": "c93d8a1d173170bd3987635d07819f9fc9e12c98193eae8c74d0513b0d7d5f25"
+  }
+}

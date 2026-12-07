@@ -1,0 +1,541 @@
+{
+  "revision": "9e6258ff726b786040a267e8bdbbf037b560285e",
+  "files": {
+    "effects/appear.py": {
+      "source": "tuxemon/core/effects/appear.py",
+      "selected": null,
+      "source_sha256": "119392524fc9f14f4d0a2a688950662d0e7f9a57f6f99e285d3fa99a4db7cfd9",
+      "output_sha256": "16e2cb92deb9ba64fe89eec8cce33e1db35c866c352fc62f44009181bd80068a"
+    },
+    "effects/burnt.py": {
+      "source": "tuxemon/core/effects/burnt.py",
+      "selected": null,
+      "source_sha256": "3dcb57fb7d78505b2e1b2853983fb2e22e4a9e57dba63ce8f608dc241ac5a943",
+      "output_sha256": "817c10620fc4045b7374d7d0f6ea836f18e0bec9eb6cd6f10227de43c5488e30"
+    },
+    "effects/chargedup.py": {
+      "source": "tuxemon/core/effects/chargedup.py",
+      "selected": null,
+      "source_sha256": "a200e21554c87862edb0d32b092c0e273928ac4e8878e28e4c7069ed438869a1",
+      "output_sha256": "a005d198403386fa66a4e7dc8cf202a34a4c872033db69853ae146f3096bb4a9"
+    },
+    "effects/charging.py": {
+      "source": "tuxemon/core/effects/charging.py",
+      "selected": null,
+      "source_sha256": "763ff68333526bdb281ad578608c6d7b16a16e002953ed739c9f368e9d7b64d1",
+      "output_sha256": "533b65b54fb09573abbc9bad205509064340c0e517499ccebe862bc3bd09c70a"
+    },
+    "effects/charmed.py": {
+      "source": "tuxemon/core/effects/charmed.py",
+      "selected": null,
+      "source_sha256": "30731cd6d97287ed3916211234f2e27653ad196b4b99242dfbe7bbb5a9b57cc2",
+      "output_sha256": "0be1ec7f44b179417b04712aa96f9ce7fa9043fb68f7e34004da6b1ab9480918"
+    },
+    "effects/confused.py": {
+      "source": "tuxemon/core/effects/confused.py",
+      "selected": null,
+      "source_sha256": "3dd17f6799854ebbeb06029dff69017ed4fac60fafdf39b1bd12015ae1d8216c",
+      "output_sha256": "766b3f8be2a91012e64d2623aa58dbe19f6e41de3702254d5708d42434127f6f"
+    },
+    "effects/cooldown_modifier.py": {
+      "source": "tuxemon/core/effects/cooldown_modifier.py",
+      "selected": null,
+      "source_sha256": "e63930d22a258c67a89a4265f111fc78d1e2bb521794a59c05a3bca4fab8127b",
+      "output_sha256": "6c27e2b8a8c682f5f267a2085b388b20f9563949942149f4fc2d7b8259e9db3d"
+    },
+    "effects/damage.py": {
+      "source": "tuxemon/core/effects/damage.py",
+      "selected": null,
+      "source_sha256": "c4c44f114779406ccc1d7b1e750612a15c4cd78b509d19754e4066295badea88",
+      "output_sha256": "47657f5f7836c4b1497846245607a5320818d0e56fdee5e002880657f5885dfd"
+    },
+    "effects/diehard.py": {
+      "source": "tuxemon/core/effects/diehard.py",
+      "selected": null,
+      "source_sha256": "8fcf45c5004e0e92299df70277ca891f9b766013514c9498bf29df5e039aeca1",
+      "output_sha256": "c352439569cd1c759748eb0660be54cd59ff407438803f2811d50547a310f2dd"
+    },
+    "effects/disappear.py": {
+      "source": "tuxemon/core/effects/disappear.py",
+      "selected": null,
+      "source_sha256": "f58cb4ec66143463b5556698778a3d29c15772b7147a29346f13b23b5e9bcb2a",
+      "output_sha256": "1280203fec45e18fd9bde721bca7ee587b2aa7b09ec13f1cc551aa5c6ffe2082"
+    },
+    "effects/elemental_shield.py": {
+      "source": "tuxemon/core/effects/elemental_shield.py",
+      "selected": null,
+      "source_sha256": "7cf2a5a6e272ec6f3a894458482b658e55e97294362fd2d704494076692d639c",
+      "output_sha256": "3a93404fb7310fba0e7479a20ecc7a4ef971d6f57ab76361f2d96f81c487b8a4"
+    },
+    "effects/empty.py": {
+      "source": "tuxemon/core/effects/empty.py",
+      "selected": null,
+      "source_sha256": "0a5103b854275f56428181266f6b372055a7b7f3da1755f2d916e239ab7c196d",
+      "output_sha256": "5e16805c8a3b29adda31bfac9427f456b225e587cefd7aaf3d6eeafb498a1127"
+    },
+    "effects/exhausted.py": {
+      "source": "tuxemon/core/effects/exhausted.py",
+      "selected": null,
+      "source_sha256": "5001bf90a53baa8f1a06f9d9b133bf1dedc2d6c03ca29d53cb08df98a1e576b1",
+      "output_sha256": "2a702612b76723d4f371359f6ed29856359365072a018b5c1197f504e5b5da56"
+    },
+    "effects/feedback.py": {
+      "source": "tuxemon/core/effects/feedback.py",
+      "selected": null,
+      "source_sha256": "343ffaf347654e3bc9cf0dd504d4ba8c766e10c66852e25cc3e753a1f712fac8",
+      "output_sha256": "08a48095678e81810478aefed14637a29e92dfbd9f9ba1e8e2f1ec3b8167d0ff"
+    },
+    "effects/festering.py": {
+      "source": "tuxemon/core/effects/festering.py",
+      "selected": null,
+      "source_sha256": "f766072a083cf9b922bb20653d745546396de7e956c26fd091bbba05a4e72a9e",
+      "output_sha256": "baa440517078effad5deb6574979cccb08a4de7e5077f6661dbb35a89411efa9"
+    },
+    "effects/flinching.py": {
+      "source": "tuxemon/core/effects/flinching.py",
+      "selected": null,
+      "source_sha256": "6d983cb3b91d74e635a05cf4cae98e7897553d1964be872b3b580f061139aff7",
+      "output_sha256": "b3244f6740ea56cb018e69b61269df5c7591ea98f26c1b54ae11061430b620f6"
+    },
+    "effects/foresight.py": {
+      "source": "tuxemon/core/effects/foresight.py",
+      "selected": null,
+      "source_sha256": "aa3c1002e2d1724844a91ee66b86a305a81f56498cd0109128e5292e382647e5",
+      "output_sha256": "c00e5b3721e6a042f26600c5ef12d568ff8fec3cae7c32af3efbcfd8f9189c6d"
+    },
+    "effects/forfeit.py": {
+      "source": "tuxemon/core/effects/forfeit.py",
+      "selected": null,
+      "source_sha256": "631ee6efdd7e77ed35447072747f82d0d03d8d6a8386278fb29f643617458801",
+      "output_sha256": "7316601aa9f06ba37d941512c3cbb26b5b299301758bff944a451f0d9adfd956"
+    },
+    "effects/give.py": {
+      "source": "tuxemon/core/effects/give.py",
+      "selected": null,
+      "source_sha256": "86887e369e0be5a85400576952e01ceb0ac044f846b3d2b91f8da3da26ebf4bb",
+      "output_sha256": "d443af15f12fcf0fdc8593a6b47ac76bd9816866fc7191d7defd9f166a5e0ca8"
+    },
+    "effects/grabbed.py": {
+      "source": "tuxemon/core/effects/grabbed.py",
+      "selected": null,
+      "source_sha256": "deb33acd4fd8edd98605463684c924f47fb66198dee678533066c4eb2be090f6",
+      "output_sha256": "702ce6f887e0d4bd0ff1f7d784e9acdf9b802f05bb472776ab5677d95ab0a280"
+    },
+    "effects/harpooned.py": {
+      "source": "tuxemon/core/effects/harpooned.py",
+      "selected": null,
+      "source_sha256": "40456e5a33e9ba7bab6a57fea907d252d8ec08bc3d3b2d43b0d1ebaf18c7ecbb",
+      "output_sha256": "7906b4ecdcd1400a5b56a7b1efc79abb247c091a0fa2478081669056507f901f"
+    },
+    "effects/healing.py": {
+      "source": "tuxemon/core/effects/healing.py",
+      "selected": null,
+      "source_sha256": "3735e0321fe369fa8e8ed6a66b50dbbb820c3eb15739412344569757dfe4ece3",
+      "output_sha256": "4a100f89838409258de88d5ed24bed2386c1d71d46c276057da1cf27df53d34f"
+    },
+    "effects/life_share.py": {
+      "source": "tuxemon/core/effects/life_share.py",
+      "selected": null,
+      "source_sha256": "7e7928b5bf67244d17a388e8d5da70c65f7bdf5c80476100b47a94bbdebc6852",
+      "output_sha256": "d725a7161f8c6bc3f3cc34c1287c39dee1bdf6d848c0e9055eb107972aac6d7c"
+    },
+    "effects/life_swap.py": {
+      "source": "tuxemon/core/effects/life_swap.py",
+      "selected": null,
+      "source_sha256": "d60fa018e98a9bc1633658f4897e422d63497dfd94dceb874044f98ed6c51ea0",
+      "output_sha256": "a2b01201fef254d0d26fb9c7b832f49e5fb0b59f6c8c71d42ad5b3bac2b008d9"
+    },
+    "effects/lifegift.py": {
+      "source": "tuxemon/core/effects/lifegift.py",
+      "selected": null,
+      "source_sha256": "99871bb98bb168eb6d300c96ce890902dfa755cc22863813cb4b8c7adb2d60cd",
+      "output_sha256": "141805bfa66e2ffcbe8f5cf9b917e1ff685d8b0ce20b972769ca2674d9ffcc85"
+    },
+    "effects/lifeleech.py": {
+      "source": "tuxemon/core/effects/lifeleech.py",
+      "selected": null,
+      "source_sha256": "710dae42fcd797826baf19b4b58ab8e67eaf0b579c4cc78202935e9b953b14f6",
+      "output_sha256": "95acac27cb3a047bd09ebd3f9032da3a4666e74a777dc3c41781719603e599b0"
+    },
+    "effects/lockdown.py": {
+      "source": "tuxemon/core/effects/lockdown.py",
+      "selected": null,
+      "source_sha256": "deca99fcbf2a28c26352a148650f8f42d357246a4d3d449d9ca60caa1223c65c",
+      "output_sha256": "0fa58509283d770a75371ee5b38510cdbdf4f1f46df8313e37360e314e5339a3"
+    },
+    "effects/money.py": {
+      "source": "tuxemon/core/effects/money.py",
+      "selected": null,
+      "source_sha256": "6357432104a8b3bbb6fad4799b73a57f1272700dc5dffcd7bb238ae03f7a45e3",
+      "output_sha256": "b4f7bd48973798600413efb868f329f9991fbcd7f081d42d67574147467ece2f"
+    },
+    "effects/move_type.py": {
+      "source": "tuxemon/core/effects/move_type.py",
+      "selected": null,
+      "source_sha256": "b395d9a10b60ba8b4a45e312bca69c3c13c51fe36df9091f571866bd050d37d3",
+      "output_sha256": "b3e53cdc9e462e68d3da2816a5223eca8bc8a82cdcc8e228f1654c14fe90b923"
+    },
+    "effects/multiattack.py": {
+      "source": "tuxemon/core/effects/multiattack.py",
+      "selected": null,
+      "source_sha256": "d593b430be4dacfad766ebba886e6d69890f3ae69f7a599290de092e70fe609b",
+      "output_sha256": "4f10a0735ce5030ac226a0a8414834cf7f96ae7e0b78610be847d6de2e3e3150"
+    },
+    "effects/noddingoff.py": {
+      "source": "tuxemon/core/effects/noddingoff.py",
+      "selected": null,
+      "source_sha256": "67d98ed3afd9647efc78a762c8e1c0809a8ef93a3c4409c96a7c8085b7e12d71",
+      "output_sha256": "31f623297ae0504f733074e6fe531dabb9cc58e8af7952e743d3c1d085bd088d"
+    },
+    "effects/photogenesis.py": {
+      "source": "tuxemon/core/effects/photogenesis.py",
+      "selected": null,
+      "source_sha256": "93f1a0b4c769a37a1fcc1f344a6147721d139e5e9f16b0272a28b20c7b8c17fb",
+      "output_sha256": "491ccea4d00203a9a503b16e4c23c120dcea9db5be76e1fc975bd306011e834d"
+    },
+    "effects/plague.py": {
+      "source": "tuxemon/core/effects/plague.py",
+      "selected": null,
+      "source_sha256": "a4b82c96214b1a3b7fbde545c1b5571511eb464941538b08a3b3271947180684",
+      "output_sha256": "22b9f55b2190b794276213d9c20c32d8a76bdbef6cd154d6d77da6e5896173c9"
+    },
+    "effects/poisoned.py": {
+      "source": "tuxemon/core/effects/poisoned.py",
+      "selected": null,
+      "source_sha256": "6fba40619e6cf67ca2929431d742d5d02436035295e75bec46cb79327f645a5b",
+      "output_sha256": "133e66292b85b381bc143145c3b80c3c7bb74fd11d37bf2bbaf53a661440a138"
+    },
+    "effects/prickly.py": {
+      "source": "tuxemon/core/effects/prickly.py",
+      "selected": null,
+      "source_sha256": "8fb54e831928118b36e1514856dcf279529817673d480022900459945591c34a",
+      "output_sha256": "4a2a0adf2465a7e1c1db29b1ff26854661dc44433c6734dfe151beaaa3055e17"
+    },
+    "effects/prop_damage.py": {
+      "source": "tuxemon/core/effects/prop_damage.py",
+      "selected": null,
+      "source_sha256": "6681f133b71efe4344f286833a3ae66787a8603d78c48817c52e543af99aa7a3",
+      "output_sha256": "3b015f1dcee0ac96b4c245471be61351775071f69d09537a3d0d7f047d98eec7"
+    },
+    "effects/prop_healing.py": {
+      "source": "tuxemon/core/effects/prop_healing.py",
+      "selected": null,
+      "source_sha256": "3083974949d893bc8a219f4ec05b850e4efb190903c11bd5d9cae0125ab41668",
+      "output_sha256": "412bda3f6f049a5392712cdefb9b1475e7ea1be16f7b54fe30de4e4cd3a16a95"
+    },
+    "effects/recover.py": {
+      "source": "tuxemon/core/effects/recover.py",
+      "selected": null,
+      "source_sha256": "ccd5c146fd6a80df3e1babddaf79e6490d28b46c0fc1caf86d860effedb9d801",
+      "output_sha256": "3635d454036edabb03cefd3f633f81e711f62473869dbd4447cc5341ab8ce4fd"
+    },
+    "effects/remove.py": {
+      "source": "tuxemon/core/effects/remove.py",
+      "selected": null,
+      "source_sha256": "720ba52f7842a8f3a50dc51a7f1f86c1e904a15ad68d747dd5f111a4fcf35985",
+      "output_sha256": "722f196c23d6d2e7499875d6eaf7ef0b583f2454d0e3ea2690e7c9f1b7292ca4"
+    },
+    "effects/retaliate.py": {
+      "source": "tuxemon/core/effects/retaliate.py",
+      "selected": null,
+      "source_sha256": "f5c1ae892128d921108d04bccaadb21af3794e32030ef2bfc27e56ce0cd50a59",
+      "output_sha256": "5aaa6deba0458de33cdd0623b7028a71f3d07bd7cadaaf1b468a9aec070e8316"
+    },
+    "effects/revenge.py": {
+      "source": "tuxemon/core/effects/revenge.py",
+      "selected": null,
+      "source_sha256": "60bffe21196ef19a42ce2df2fea88bf11bc4616c72f8694705d06f35e4904dbc",
+      "output_sha256": "35aa748c1c67952635401b8dfec6a9e4341cc24bbec620b81779eb4ac18ba6a9"
+    },
+    "effects/reverse.py": {
+      "source": "tuxemon/core/effects/reverse.py",
+      "selected": null,
+      "source_sha256": "64094e198b09a2855cf497fbf78afbe7ba8f6ae8c0c1310ce37ba0e301d22ab4",
+      "output_sha256": "21adcf243ddec5d4b0c62afe7b52ef845af43f7ff2c09b0a649693a1d6e4c6d3"
+    },
+    "effects/run.py": {
+      "source": "tuxemon/core/effects/run.py",
+      "selected": null,
+      "source_sha256": "0080790142c5de40964ed416e71d4d537fcd5aafa8f78047897ac7e8ec9787d8",
+      "output_sha256": "23c22ee6b4288e3d9408f32b7d31ecd3916cee2e74152c492e2e40b1c7ba6de6"
+    },
+    "effects/sacrifice.py": {
+      "source": "tuxemon/core/effects/sacrifice.py",
+      "selected": null,
+      "source_sha256": "4599ae856fc50234b7580e94ac90189f4cf5fd804f7f56de229e283da094e5f2",
+      "output_sha256": "4ac18941ddab6c5d7a722049f31c02145998f7d8182b980a5d5c56bb16ecae76"
+    },
+    "effects/scope.py": {
+      "source": "tuxemon/core/effects/scope.py",
+      "selected": null,
+      "source_sha256": "124fb98ed029aab1e921b9e6862e0b8a7f2d73febdae6c9d7da5139fcd3408b4",
+      "output_sha256": "fecda360afeb2d3aa310b0b33e1132fdd79483f42ede15bac596c9211c8668eb"
+    },
+    "effects/spiky.py": {
+      "source": "tuxemon/core/effects/spiky.py",
+      "selected": null,
+      "source_sha256": "2e12afbb006fe8609402cbcf55f8d0e5b8bcebb07605ebd69eca766611c3c14e",
+      "output_sha256": "3e6da5718e44157eea76bb77c1bb410d1dbe68dfec3a8eb8ad02281771fdcd2e"
+    },
+    "effects/splash.py": {
+      "source": "tuxemon/core/effects/splash.py",
+      "selected": null,
+      "source_sha256": "9d5d5724c9c3b48dd968347b408055604992632cb2ecbfbd3bfa0467863183da",
+      "output_sha256": "78d65de413905706f6f746e96cfdc7f98e70c45a696668a426e54114eb5f9bfd"
+    },
+    "effects/statchange.py": {
+      "source": "tuxemon/core/effects/statchange.py",
+      "selected": null,
+      "source_sha256": "b4c42ccd59bddbeb2193f9a1f181ba7fbdc60ee428acedb139b84ce4b01f7c6c",
+      "output_sha256": "94f5d50f6c8517c9fd0abec173553ebd2832e2f0786517b25c268819f8d21781"
+    },
+    "effects/stuck.py": {
+      "source": "tuxemon/core/effects/stuck.py",
+      "selected": null,
+      "source_sha256": "5d231c7dfdf2c96a7087f43db715bf306057ef5d84d76bc7238912a976f0e4b8",
+      "output_sha256": "514e3bb17131cbf7547a4fd789ebb4c879d6258981c6c0d0855158f1c2e79a74"
+    },
+    "effects/swap.py": {
+      "source": "tuxemon/core/effects/swap.py",
+      "selected": null,
+      "source_sha256": "a2f938909f26805bb3ad6e247364560d4c9e279f471fd2b0ffd468ea1673f118",
+      "output_sha256": "f97f7ff65b7053288a88e3a4a6efe8b44783bff0375570080c7ce9913a438a6f"
+    },
+    "effects/switch.py": {
+      "source": "tuxemon/core/effects/switch.py",
+      "selected": null,
+      "source_sha256": "cd4560b18ba272bb946ea46ccd2033517a2055782aec26b164fd368d829008a5",
+      "output_sha256": "fcadd49e27a961db50a5deaeb092de0a11bdd61b24d17c46e503be5831403821"
+    },
+    "effects/transfer.py": {
+      "source": "tuxemon/core/effects/transfer.py",
+      "selected": null,
+      "source_sha256": "5140e3926ae3289522e50f9952d98e8cc3a77bcdaca5dd252090324cf8949a74",
+      "output_sha256": "bc2963890e60d0a5fa882aee2a54ee237ff5ccb0929b40b2a4e1f32e6fc8f371"
+    },
+    "effects/wasting.py": {
+      "source": "tuxemon/core/effects/wasting.py",
+      "selected": null,
+      "source_sha256": "a3ff244664a4a8488cd6a36a944d7cc3f9f07d2a704ccc2153ea73ce15d14f8c",
+      "output_sha256": "64879a1018dadb1d828afc061972dc7b5051fc86909d839db359b2bef27b9616"
+    },
+    "effects/wild.py": {
+      "source": "tuxemon/core/effects/wild.py",
+      "selected": null,
+      "source_sha256": "8bcae39bbbfc91099054100af765e9cda86cd0ade5fc82c1d12868e4a396f54c",
+      "output_sha256": "1afded8e504a413f0c3d4182c0b448f830feacdec2f2869b88dfe06ddae9fde4"
+    },
+    "core_effect.py": {
+      "source": "tuxemon/core/core_effect.py",
+      "selected": null,
+      "source_sha256": "1aa9ca198daeedb4ba3bc289f794bcf144463b1a35658880ebc37d1455c60fac",
+      "output_sha256": "040ffbdbffb4b8b6d470a51a78a982ee59d365cf6510e9331e610ec04583117c"
+    },
+    "cooldown.py": {
+      "source": "tuxemon/technique/cooldown.py",
+      "selected": null,
+      "source_sha256": "b0b0b47d5c2825d9b61ec0635871f7f6e2edda8be710726de229129b8e59726e",
+      "output_sha256": "b0b0b47d5c2825d9b61ec0635871f7f6e2edda8be710726de229129b8e59726e"
+    },
+    "lifecycle.py": {
+      "source": "tuxemon/status/lifecycle.py",
+      "selected": null,
+      "source_sha256": "b55954d1bc674a43a7683f977b3b5e50683c776b2fe485c550d900f6a8b372f4",
+      "output_sha256": "b55954d1bc674a43a7683f977b3b5e50683c776b2fe485c550d900f6a8b372f4"
+    },
+    "immunity_engine.py": {
+      "source": "tuxemon/status/immunity_engine.py",
+      "selected": null,
+      "source_sha256": "4e74ba9282bd1dff21bbf2c5d472c25976b4a1e30b1fd5977277bab7bf9aab3e",
+      "output_sha256": "b9112db311107cc4c0c105127203d8e2d2435d6cc097530475aecd93c3bc8138"
+    },
+    "transition_engine.py": {
+      "source": "tuxemon/status/transition_engine.py",
+      "selected": null,
+      "source_sha256": "35cb281151e3f7a88c09e2cd047402a0d9a488bca8e9715cf177ffa4b1835219",
+      "output_sha256": "7b2571352d00253fc887ca173b703352eeea27b1dcc7af30e380be84633bb6a3"
+    },
+    "status_handler.py": {
+      "source": "tuxemon/monster/status.py",
+      "selected": null,
+      "source_sha256": "e5add6c56f54018ccd0848be2be84ecae91c320dbb6c6826ab90619424ab3e3c",
+      "output_sha256": "9ecd0c1dd6a75290fc4e85b971e628a05b582d4e65ef05cebbe6f0530f8d30f6"
+    },
+    "stat_utils.py": {
+      "source": "tuxemon/monster/stat_utils.py",
+      "selected": null,
+      "source_sha256": "27181798615751bc5a8d17fafc5d508967a1249c94f266d0047efb4404d9f0a5",
+      "output_sha256": "ef58be61bdf884fb3adc74d10a484f496cd42eeee5d29f1fdd23dddf460a6aeb"
+    },
+    "action_queue.py": {
+      "source": "tuxemon/combat/action_queue.py",
+      "selected": null,
+      "source_sha256": "1dd3a3e58814282aabb71054ca8040bf6a85cc96f6a1ec70294739b6db5af469",
+      "output_sha256": "f9d832f8bffc3b460d9bf4b2ad90b56c4e013ec950bd6b715c4a73275ef18a11"
+    },
+    "sort_manager.py": {
+      "source": "tuxemon/combat/sort_manager.py",
+      "selected": null,
+      "source_sha256": "6338035fe8c2ef1c201ccd77d0ce813023597cca5e90fb5ea9ef5db9c2ec696d",
+      "output_sha256": "230656594f22d083ef7f04e9fad54a7bb8a69bd9517d57f2a478c0850252639a"
+    },
+    "modifiers.py": {
+      "source": "tuxemon/modifiers.py",
+      "selected": null,
+      "source_sha256": "597fc7e6d81c64425e73c4bf327b331edfddd56136898bb3fa1e7f1364be38d4",
+      "output_sha256": "ea052d20d041751834330b4863d150330b5a57dbe88ac5678bd5d585a20d0bfe"
+    },
+    "common.py": {
+      "source": "tuxemon/event/conditions/common.py",
+      "selected": null,
+      "source_sha256": "ebcae69801592efde81e58bf38b59f881fed0d9da1c12f317b43a4256777e516",
+      "output_sha256": "b21895bed9c7e9c95d6736a5af91907743ccb0f23b1555780ce23032a568b7c9"
+    },
+    "core_processor.py": {
+      "source": "tuxemon/core/core_processor.py",
+      "selected": [
+        "EffectProcessor"
+      ],
+      "source_sha256": "dca90dcce3b501093b053aede92eb0ef2ef0c21457cdeb24336fe1adc062876d",
+      "output_sha256": "a4cae36acf6c54b936a7baaeef37da16c40907a4601880a3c759393851ead3f9"
+    },
+    "stats.py": {
+      "source": "tuxemon/monster/stats.py",
+      "selected": [
+        "BasicStats",
+        "NONLINEAR_TABLE",
+        "MIN_STAGE",
+        "MAX_STAGE",
+        "DEFAULT_SCALING_MODE",
+        "DEFAULT_STEP_LIMIT",
+        "stage_multiplier",
+        "StatStage",
+        "StatContribution",
+        "TemporaryStatBoosts"
+      ],
+      "source_sha256": "3a78673cc01bda2b16c8e386a6e5cb7f91491712a408c127958f4a32bff76ff4",
+      "output_sha256": "6949ae318e7f7fa144419ab7213a7f8b4c1c1e2615f4d7ad0e8b486d0d17c633"
+    },
+    "formula.py": {
+      "source": "tuxemon/formula.py",
+      "selected": [
+        "simple_damage_multiplier",
+        "simple_damage_calculate",
+        "simple_heal",
+        "calculate_time_based_multiplier",
+        "simple_recover",
+        "calculate_hp_transfer",
+        "speed_monster",
+        "relative_escape",
+        "default_escape",
+        "attempt_escape"
+      ],
+      "source_sha256": "90b479be5ecb34d5b57970bef3e48410d27ec21119cc267ac12eb509d01701bd",
+      "output_sha256": "98df0acf4864e4b7a63161cda7736210ec595b65e973c8660eef23ed5f01097b"
+    },
+    "plague.py": {
+      "source": "tuxemon/monster/plague.py",
+      "selected": [
+        "InfectionResult",
+        "InoculationResult",
+        "MonsterPlagueHandler"
+      ],
+      "source_sha256": "2cbe8a20ecf067a76a52819f3888fca62a289723b24e6193a8c39c97c08eb08d",
+      "output_sha256": "4a6bcdc562b8f7c47c1e432c4c60d1b2dad5bf30330c83686829461883aa9c8f"
+    },
+    "enums.py": {
+      "source": "tuxemon/db.py",
+      "selected": [
+        "EffectPhase",
+        "Range",
+        "SpeedLabel",
+        "CategoryStatus",
+        "ResponseStatus",
+        "BlockedReason",
+        "TargetType",
+        "PlagueType",
+        "StackingMode",
+        "Comparison"
+      ],
+      "source_sha256": "540f316592caac7f959e99a12d20c146f4afeb6f774fee38f6f386fdffbcee9e",
+      "output_sha256": "feaa0420479ffc6864bbf4dfeb653ef503fbcb3c250aa79f18b60c84528cb320"
+    },
+    "combat_rules.py": {
+      "source": "tuxemon/combat/session.py",
+      "methods": [
+        "get_targets_from_map",
+        "get_targets",
+        "get_target_monsters",
+        "pre_checking",
+        "apply_technique",
+        "apply_statuses",
+        "skips_decision",
+        "restore_stranded_monsters",
+        "add_monster_into_play"
+      ],
+      "source_sha256": "3d3134cbd2bb87e10f4f270b4df021c2b1aab1d657d826b0b260d5ed4ae8d7fb",
+      "output_sha256": "6038dc9c33905d38e3683532b7c3b24820c5f2581c130364bc4353f6220cb683"
+    },
+    "plagues.json": {
+      "source": "mods/plagues.yaml",
+      "source_sha256": "a6f31537d1ab3a6d5b9007c510026f9e253777a4ea646d6f87a12b4e601acaf0",
+      "output_sha256": "829b13bb906470ab3398a61a2bc470713f759b0c6201b007e2098c462024bdda"
+    }
+  },
+  "effects": {
+    "appear": "AppearEffect",
+    "burnt": "BurntEffect",
+    "chargedup": "ChargedUpEffect",
+    "charging": "ChargingEffect",
+    "charmed": "CharmedEffect",
+    "confused": "ConfusedEffect",
+    "cooldown_modifier": "CooldownModifierEffect",
+    "damage": "DamageEffect",
+    "diehard": "DieHardEffect",
+    "disappear": "DisappearEffect",
+    "elemental_shield": "ElementalShieldBackEffect",
+    "empty": "EmptyEffect",
+    "exhausted": "ExhaustedEffect",
+    "feedback": "FeedBackEffect",
+    "festering": "FesteringEffect",
+    "flinching": "FlinchingEffect",
+    "foresight": "ForesightEffect",
+    "forfeit": "ForfeitEffect",
+    "give": "GiveEffect",
+    "grabbed": "GrabbedEffect",
+    "harpooned": "HarpoonedEffect",
+    "healing": "HealingEffect",
+    "life_share": "LifeShareEffect",
+    "life_swap": "LifeSwapEffect",
+    "lifegift": "LifeGiftEffect",
+    "lifeleech": "LifeLeechEffect",
+    "lockdown": "LockdownEffect",
+    "money": "MoneyEffect",
+    "move_type": "MoveTypeEffect",
+    "multiattack": "MultiAttackEffect",
+    "noddingoff": "NoddingOffEffect",
+    "photogenesis": "PhotogenesisEffect",
+    "plague": "PlagueEffect",
+    "poisoned": "PoisonedEffect",
+    "prickly": "PricklyBackEffect",
+    "prop_damage": "PropDamageEffect",
+    "prop_healing": "PropHealingEffect",
+    "recover": "RecoverEffect",
+    "remove": "RemoveEffect",
+    "retaliate": "RetaliateEffect",
+    "revenge": "RevengeEffect",
+    "reverse": "ReverseEffect",
+    "run": "RunEffect",
+    "sacrifice": "SacrificeEffect",
+    "scope": "ScopeEffect",
+    "spiky": "SpikyEffect",
+    "splash": "SplashEffect",
+    "statchange": "StatChangeEffect",
+    "stuck": "StuckEffect",
+    "swap": "SwapEffect",
+    "switch": "SwitchEffect",
+    "transfer": "TransferEffect",
+    "wasting": "WastingEffect",
+    "wild": "WildEffect"
+  }
+}

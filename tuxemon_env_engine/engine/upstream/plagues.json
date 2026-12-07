@@ -1,0 +1,11 @@
+{
+  "plagues": {
+    "spyderbite": {
+      "spreadness": 0.125,
+      "message_spread_success": "combat_state_plague2",
+      "message_target_resists": "combat_state_plague3",
+      "message_minor_effect": "combat_state_plague1",
+      "message_target_infected": "combat_state_plague4"
+    }
+  }
+}

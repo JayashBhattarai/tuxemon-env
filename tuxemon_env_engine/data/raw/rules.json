@@ -1,0 +1,1770 @@
+{
+  "metadata": {
+    "repository": "https://github.com/Tuxemon/Tuxemon",
+    "revision": "9e6258ff726b786040a267e8bdbbf037b560285e",
+    "level": 50,
+    "preset": "neutral-zero-iv-zero-tp",
+    "tastes_enabled": false,
+    "individual_values": 0,
+    "training_points": 0,
+    "custom_stats": 0,
+    "stage_multiplier": false,
+    "formula": "int(shape_stat * (level + coeff_stats) + IV + int(TP * level / 100) + custom_stat); round cold then warm tastes",
+    "default_move_policy": "last four eligible official level-up techniques; official fallback if none; fallback also available when all learned moves are unavailable",
+    "runtime_omissions": [
+      "inventory and held items (disabled by this format)",
+      "overworld progression and presentation",
+      "multiple active slots (singles format)"
+    ]
+  },
+  "monster": {
+    "level_range": [
+      0,
+      100
+    ],
+    "max_tps": 150,
+    "max_total_tps": 300,
+    "default_tp_gain": 1,
+    "max_moves": 4,
+    "catch_rate_range": [
+      0,
+      100
+    ],
+    "catch_resistance_range": [
+      0.0,
+      2.0
+    ],
+    "starting_bond": 25,
+    "bond_range": [
+      0,
+      100
+    ],
+    "bond_stage_floors": {
+      "basic": 0,
+      "standalone": 0,
+      "stage1": 20,
+      "stage2": 40
+    },
+    "bond_acquisition": {
+      "unknown": 25,
+      "captured": 25,
+      "traded": 10,
+      "bred": 40,
+      "gifted": 30,
+      "purchased": 20,
+      "rescued": 35,
+      "created": 25
+    },
+    "bond_milestones": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "bond_modifiers": {
+      "fainted": -10,
+      "win_battle": 3
+    },
+    "iv_range": [
+      0,
+      15
+    ],
+    "coeff_stats": 7,
+    "weight_range": [
+      -0.1,
+      0.1
+    ],
+    "height_range": [
+      -0.1,
+      0.1
+    ],
+    "bond_sentiments": {
+      "despises": [
+        0,
+        20
+      ],
+      "wary": [
+        21,
+        50
+      ],
+      "gets_along": [
+        51,
+        75
+      ],
+      "adores": [
+        76,
+        100
+      ]
+    },
+    "bond_icons": {
+      "despises": "gfx/ui/icons/bond/bond1.png",
+      "wary": "gfx/ui/icons/bond/bond2.png",
+      "gets_along": "gfx/ui/icons/bond/bond3.png",
+      "adores": "gfx/ui/icons/bond/bond4.png"
+    },
+    "bond_strings": {
+      "despises": "menu_bond_despise",
+      "wary": "menu_bond_wary",
+      "gets_along": "menu_bond_along",
+      "adores": "menu_bond_adore"
+    },
+    "opposite_tastes": {
+      "peppy": [
+        "mild"
+      ],
+      "mild": [
+        "peppy"
+      ],
+      "salty": [
+        "sweet"
+      ],
+      "sweet": [
+        "salty"
+      ],
+      "hearty": [
+        "soft"
+      ],
+      "soft": [
+        "hearty"
+      ],
+      "zesty": [
+        "flakey"
+      ],
+      "flakey": [
+        "zesty"
+      ],
+      "refined": [
+        "dry"
+      ],
+      "dry": [
+        "refined"
+      ],
+      "savory": [
+        "bland"
+      ],
+      "bland": [
+        "savory"
+      ]
+    },
+    "bond_preferences": {
+      "great": 10,
+      "good": 5,
+      "average": 0,
+      "bad": -5,
+      "terrible": -10
+    },
+    "experience_multipliers": {
+      "unknown": 1.0,
+      "captured": 1.0,
+      "traded": 1.5,
+      "bred": 1.2,
+      "gifted": 1.2,
+      "purchased": 0.9,
+      "rescued": 1.3,
+      "created": 1.0
+    },
+    "experience_groups": {
+      "default": {
+        "multiplier": 1.0,
+        "description": "Standard leveling rate",
+        "experience_coefficient": 3
+      },
+      "fast": {
+        "multiplier": 0.8,
+        "description": "Levels up quickly (80% of base EXP)",
+        "experience_coefficient": 3
+      },
+      "slow": {
+        "multiplier": 1.25,
+        "description": "Levels up slowly (125% of base EXP)",
+        "experience_coefficient": 3
+      }
+    }
+  },
+  "combat": {
+    "letter_time": 0.02,
+    "action_time": 2.0,
+    "multiplier_range": [
+      0.25,
+      4.0
+    ],
+    "multiplier_map": {
+      "4": "attack_very_effective",
+      "2": "attack_effective",
+      "0.5": "attack_resisted",
+      "0.25": "attack_weak"
+    },
+    "speed_factor": 0.25,
+    "speed_offset": 50.0,
+    "dodge_modifier": 0.01,
+    "base_speed_bonus": 1.0,
+    "min_speed_modifier": 1.0,
+    "sort_order": [
+      "potion",
+      "utility",
+      "quest",
+      "meta",
+      "damage"
+    ]
+  },
+  "range_map": {
+    "melee": [
+      {
+        "user_stat": "melee",
+        "weight": 1.0
+      },
+      {
+        "target_stat": "armour",
+        "weight": 1.0
+      }
+    ],
+    "touch": [
+      {
+        "user_stat": "melee",
+        "weight": 1.0
+      },
+      {
+        "target_stat": "dodge",
+        "weight": 1.0
+      }
+    ],
+    "ranged": [
+      {
+        "user_stat": "ranged",
+        "weight": 1.0
+      },
+      {
+        "target_stat": "dodge",
+        "weight": 1.0
+      }
+    ],
+    "reach": [
+      {
+        "user_stat": "ranged",
+        "weight": 1.0
+      },
+      {
+        "target_stat": "armour",
+        "weight": 1.0
+      }
+    ],
+    "reliable": [
+      {
+        "user_stat": "level",
+        "weight": 1.0
+      },
+      {
+        "target_stat": "resist",
+        "weight": 1.0
+      }
+    ]
+  },
+  "shapes": {
+    "blob": {
+      "armour": 8,
+      "dodge": 4,
+      "hp": 8,
+      "melee": 4,
+      "ranged": 8,
+      "speed": 4
+    },
+    "brute": {
+      "armour": 7,
+      "dodge": 5,
+      "hp": 7,
+      "melee": 8,
+      "ranged": 4,
+      "speed": 5
+    },
+    "dragon": {
+      "armour": 7,
+      "dodge": 5,
+      "hp": 6,
+      "melee": 6,
+      "ranged": 6,
+      "speed": 6
+    },
+    "flier": {
+      "armour": 5,
+      "dodge": 7,
+      "hp": 4,
+      "melee": 8,
+      "ranged": 4,
+      "speed": 8
+    },
+    "grub": {
+      "armour": 7,
+      "dodge": 5,
+      "hp": 7,
+      "melee": 4,
+      "ranged": 8,
+      "speed": 5
+    },
+    "humanoid": {
+      "armour": 5,
+      "dodge": 7,
+      "hp": 4,
+      "melee": 4,
+      "ranged": 8,
+      "speed": 8
+    },
+    "hunter": {
+      "armour": 4,
+      "dodge": 8,
+      "hp": 5,
+      "melee": 8,
+      "ranged": 4,
+      "speed": 7
+    },
+    "landrace": {
+      "armour": 8,
+      "dodge": 4,
+      "hp": 8,
+      "melee": 8,
+      "ranged": 4,
+      "speed": 4
+    },
+    "leviathan": {
+      "armour": 8,
+      "dodge": 4,
+      "hp": 8,
+      "melee": 6,
+      "ranged": 6,
+      "speed": 4
+    },
+    "piscine": {
+      "armour": 6,
+      "dodge": 6,
+      "hp": 8,
+      "melee": 6,
+      "ranged": 6,
+      "speed": 4
+    },
+    "polliwog": {
+      "armour": 4,
+      "dodge": 8,
+      "hp": 5,
+      "melee": 4,
+      "ranged": 8,
+      "speed": 7
+    },
+    "serpent": {
+      "armour": 6,
+      "dodge": 6,
+      "hp": 6,
+      "melee": 4,
+      "ranged": 8,
+      "speed": 6
+    },
+    "sprite": {
+      "armour": 6,
+      "dodge": 6,
+      "hp": 4,
+      "melee": 6,
+      "ranged": 6,
+      "speed": 8
+    },
+    "varmint": {
+      "armour": 6,
+      "dodge": 6,
+      "hp": 6,
+      "melee": 8,
+      "ranged": 4,
+      "speed": 6
+    }
+  },
+  "tastes": [
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.9,
+          "values": [
+            "speed"
+          ]
+        }
+      ],
+      "name": "taste_mild",
+      "rarity_score": 1.0,
+      "slug": "mild",
+      "taste_type": "cold"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.9,
+          "values": [
+            "melee"
+          ]
+        }
+      ],
+      "name": "taste_sweet",
+      "rarity_score": 1.0,
+      "slug": "sweet",
+      "taste_type": "cold"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.9,
+          "values": [
+            "armour"
+          ]
+        }
+      ],
+      "name": "taste_soft",
+      "rarity_score": 1.0,
+      "slug": "soft",
+      "taste_type": "cold"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.9,
+          "values": [
+            "ranged"
+          ]
+        }
+      ],
+      "name": "taste_flakey",
+      "rarity_score": 1.0,
+      "slug": "flakey",
+      "taste_type": "cold"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.9,
+          "values": [
+            "dodge"
+          ]
+        }
+      ],
+      "name": "taste_dry",
+      "rarity_score": 1.0,
+      "slug": "dry",
+      "taste_type": "cold"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.1,
+          "values": [
+            "speed"
+          ]
+        }
+      ],
+      "name": "taste_peppy",
+      "rarity_score": 1.0,
+      "slug": "peppy",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.1,
+          "values": [
+            "melee"
+          ]
+        }
+      ],
+      "name": "taste_salty",
+      "rarity_score": 1.0,
+      "slug": "salty",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.1,
+          "values": [
+            "armour"
+          ]
+        }
+      ],
+      "name": "taste_hearty",
+      "rarity_score": 1.0,
+      "slug": "hearty",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.1,
+          "values": [
+            "ranged"
+          ]
+        }
+      ],
+      "name": "taste_zesty",
+      "rarity_score": 1.0,
+      "slug": "zesty",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.1,
+          "values": [
+            "dodge"
+          ]
+        }
+      ],
+      "name": "taste_refined",
+      "rarity_score": 1.0,
+      "slug": "refined",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 1.05,
+          "values": [
+            "hp"
+          ]
+        }
+      ],
+      "name": "taste_savory",
+      "rarity_score": 0.4,
+      "slug": "savory",
+      "taste_type": "warm"
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "stat",
+          "multiplier": 0.95,
+          "values": [
+            "hp"
+          ]
+        }
+      ],
+      "name": "taste_bland",
+      "rarity_score": 0.4,
+      "slug": "bland",
+      "taste_type": "cold"
+    }
+  ],
+  "statuses": [
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_blinded.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "blinded",
+      "sort": "meta",
+      "stat_modifiers": {
+        "speed": {
+          "value": 0.5,
+          "operation": "*"
+        },
+        "dodge": {
+          "value": 0.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 17,
+      "use_failure": null,
+      "use_success": "combat_state_blinded_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "type",
+          "values": [
+            "fire"
+          ],
+          "multiplier": 0.0,
+          "source": "fire immunity"
+        },
+        {
+          "attribute": "type",
+          "values": [
+            "frost"
+          ],
+          "multiplier": 2.0,
+          "source": "fire extra damage"
+        }
+      ],
+      "behaviors": {
+        "persists_after_combat": true
+      },
+      "category": "negative",
+      "effects": [
+        {
+          "type": "burnt",
+          "parameters": [
+            "8",
+            "weakest"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_burn.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "step_effect_value": 1.0,
+      "step_effect_type": "flat_damage",
+      "step_interval": 10,
+      "slug": "burn",
+      "sort": "meta",
+      "cond_id": 22,
+      "use_failure": "generic_failure",
+      "use_success": "combat_state_burn_end",
+      "gain_cond": "combat_state_burn_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "statchange"
+        },
+        {
+          "type": "chargedup"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_chargedup.png",
+      "on_tech_use": "exhausted",
+      "slug": "chargedup",
+      "sort": "meta",
+      "stat_modifiers": {
+        "armour": {
+          "value": 2,
+          "operation": "*"
+        },
+        "dodge": {
+          "value": 2,
+          "operation": "*"
+        },
+        "melee": {
+          "value": 2,
+          "operation": "*"
+        },
+        "ranged": {
+          "value": 2,
+          "operation": "*"
+        },
+        "speed": {
+          "value": 2,
+          "operation": "*"
+        }
+      },
+      "cond_id": 9,
+      "use_failure": null,
+      "use_success": "combat_state_chargedup_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "charging"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_charging.png",
+      "on_tech_use": "chargedup",
+      "on_item_use": "chargedup",
+      "slug": "charging",
+      "sort": "meta",
+      "cond_id": 8,
+      "use_failure": null,
+      "use_success": "combat_state_charging_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "charmed",
+          "parameters": [
+            "0.5"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_charmed.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "charmed",
+      "sort": "meta",
+      "cond_id": 25,
+      "use_failure": null,
+      "use_success": "combat_state_charmed_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "confused",
+          "parameters": [
+            "0.5"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_confused.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "on_tech_use": "empty",
+      "slug": "confused",
+      "sort": "meta",
+      "cond_id": 19,
+      "use_failure": null,
+      "use_success": "combat_state_confused_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "diehard",
+          "parameters": [
+            "1"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_diehard.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "diehard",
+      "sort": "meta",
+      "cond_id": 4,
+      "use_failure": null,
+      "use_success": "combat_state_diehard_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "elemental_shield",
+          "parameters": [
+            "16",
+            "special"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_elementalshield.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "elementalshield",
+      "sort": "meta",
+      "cond_id": 28,
+      "use_failure": null,
+      "use_success": "combat_state_elemental_shield_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "effects": [],
+      "icon": "gfx/ui/icons/status/icon_eliminated.png",
+      "slug": "eliminated",
+      "sort": "meta",
+      "cond_id": 0,
+      "use_failure": null,
+      "use_success": null,
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_enraged.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "enraged",
+      "sort": "meta",
+      "stat_modifiers": {
+        "melee": {
+          "value": 2,
+          "operation": "*"
+        },
+        "ranged": {
+          "value": 0.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 12,
+      "use_failure": null,
+      "use_success": "combat_state_enraged_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "statchange"
+        },
+        {
+          "type": "exhausted"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_exhausted.png",
+      "on_negative_status": "replaced",
+      "slug": "exhausted",
+      "sort": "meta",
+      "stat_modifiers": {
+        "melee": {
+          "value": 0.5,
+          "operation": "*"
+        },
+        "ranged": {
+          "value": 0.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 11,
+      "use_failure": null,
+      "use_success": "combat_state_exhausted_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "neutral",
+      "effects": [],
+      "icon": "gfx/ui/icons/status/icon_faint.png",
+      "slug": "faint",
+      "sort": "meta",
+      "cond_id": 0,
+      "use_failure": null,
+      "use_success": null,
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_faint",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "feedback",
+          "parameters": [
+            "8",
+            "ranged:reach"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_feedback.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "feedback",
+      "sort": "meta",
+      "cond_id": 30,
+      "use_failure": null,
+      "use_success": "combat_state_feedback_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "festering"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_festering.png",
+      "on_positive_status": "removed",
+      "on_negative_status": "replaced",
+      "slug": "festering",
+      "sort": "meta",
+      "cond_id": 20,
+      "use_failure": null,
+      "use_success": "combat_state_festering_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "flinching",
+          "parameters": [
+            "0.5"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_flinching.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "on_tech_use": "empty",
+      "slug": "flinching",
+      "sort": "meta",
+      "cond_id": 25,
+      "use_failure": null,
+      "use_success": "combat_state_flinching_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_focused.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "removed",
+      "slug": "focused",
+      "sort": "meta",
+      "stat_modifiers": {
+        "dodge": {
+          "value": 1.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 14,
+      "use_failure": null,
+      "use_success": "combat_state_focused_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "conditions": [
+        {
+          "type": "current_hp",
+          "parameters": [
+            ">",
+            "0"
+          ],
+          "operator": "is"
+        }
+      ],
+      "effects": [
+        {
+          "type": "grabbed",
+          "parameters": [
+            "2",
+            "ranged:reach"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_grabbed.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "bond": true,
+      "slug": "grabbed",
+      "sort": "meta",
+      "cond_id": 5,
+      "use_failure": null,
+      "use_success": "combat_state_grabbed_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_hardshell.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "removed",
+      "slug": "hardshell",
+      "sort": "meta",
+      "stat_modifiers": {
+        "armour": {
+          "value": 1.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 1,
+      "use_failure": null,
+      "use_success": "combat_state_hardshell_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_bite",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "harpooned",
+          "parameters": [
+            "8"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_harpooned.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "harpooned",
+      "sort": "meta",
+      "cond_id": 27,
+      "use_failure": null,
+      "use_success": "combat_state_harpooned_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "conditions": [
+        {
+          "type": "current_hp",
+          "parameters": [
+            ">",
+            "0"
+          ],
+          "operator": "is"
+        }
+      ],
+      "effects": [
+        {
+          "type": "lifegift",
+          "parameters": [
+            "16"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_lifegift.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "bond": true,
+      "slug": "lifegift",
+      "sort": "meta",
+      "cond_id": 33,
+      "use_failure": null,
+      "use_success": "combat_state_lifegift_end",
+      "gain_cond": "combat_state_lifegift_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_bite",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "conditions": [
+        {
+          "type": "current_hp",
+          "parameters": [
+            ">",
+            "0"
+          ],
+          "operator": "is"
+        }
+      ],
+      "effects": [
+        {
+          "type": "lifeleech",
+          "parameters": [
+            "16"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_lifeleech.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "bond": true,
+      "slug": "lifeleech",
+      "sort": "meta",
+      "cond_id": 3,
+      "use_failure": null,
+      "use_success": "combat_state_lifeleech_end",
+      "gain_cond": "combat_state_lifeleech_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_bite",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "lockdown"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_lockdown.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "lockdown",
+      "sort": "meta",
+      "cond_id": 23,
+      "use_failure": null,
+      "use_success": "combat_state_lockdown_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "noddingoff",
+          "parameters": [
+            "0.5"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_noddingoff.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "on_tech_use": "empty",
+      "slug": "noddingoff",
+      "sort": "meta",
+      "cond_id": 6,
+      "duration": 5,
+      "use_failure": null,
+      "use_success": "combat_state_dozing_get",
+      "gain_cond": "combat_state_noddingoff_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [
+        {
+          "attribute": "type",
+          "values": [
+            "venom"
+          ],
+          "multiplier": 0.0,
+          "source": "poison immunity"
+        }
+      ],
+      "behaviors": {
+        "persists_after_combat": true
+      },
+      "category": "negative",
+      "effects": [
+        {
+          "type": "poisoned",
+          "parameters": [
+            "8",
+            "weakest"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_poison.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "step_effect_value": 1.0,
+      "step_effect_type": "flat_damage",
+      "step_interval": 10,
+      "slug": "poison",
+      "sort": "meta",
+      "cond_id": 2,
+      "use_failure": null,
+      "use_success": "combat_state_poison_end",
+      "gain_cond": "combat_state_poison_get",
+      "visuals": {
+        "animation": "drip_green",
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "prickly",
+          "parameters": [
+            "8",
+            "touch:melee"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_prickly.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "prickly",
+      "sort": "meta",
+      "cond_id": 29,
+      "use_failure": null,
+      "use_success": "combat_state_prickly_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "recover",
+          "parameters": [
+            "16"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_recover.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "recover",
+      "sort": "meta",
+      "cond_id": 15,
+      "use_failure": null,
+      "use_success": "combat_state_recover_end",
+      "gain_cond": "combat_state_recover_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_bite",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "retaliate"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_retaliate.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "retaliate",
+      "sort": "meta",
+      "cond_id": 31,
+      "use_failure": null,
+      "use_success": "combat_state_retaliate_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "revenge"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_revenge.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "revenge",
+      "sort": "meta",
+      "cond_id": 32,
+      "use_failure": null,
+      "use_success": "combat_state_revenge_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_slow.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "slow",
+      "sort": "meta",
+      "stat_modifiers": {
+        "speed": {
+          "value": 0.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 21,
+      "use_failure": null,
+      "use_success": "combat_state_slow_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "positive",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_sniping.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "sniping",
+      "sort": "meta",
+      "stat_modifiers": {
+        "melee": {
+          "value": 0.5,
+          "operation": "*"
+        },
+        "ranged": {
+          "value": 2,
+          "operation": "*"
+        }
+      },
+      "cond_id": 13,
+      "use_failure": null,
+      "use_success": "combat_state_sniping_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "statchange"
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_softened.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "softened",
+      "sort": "meta",
+      "stat_modifiers": {
+        "armour": {
+          "value": 0.5,
+          "operation": "*"
+        },
+        "speed": {
+          "value": 0.5,
+          "operation": "*"
+        }
+      },
+      "cond_id": 16,
+      "use_failure": null,
+      "use_success": "combat_state_softened_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "spiky",
+          "parameters": [
+            "8"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_harpooned.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "spiky",
+      "sort": "meta",
+      "cond_id": 34,
+      "use_failure": null,
+      "use_success": "combat_state_spiky_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "conditions": [
+        {
+          "type": "current_hp",
+          "parameters": [
+            ">",
+            "0"
+          ],
+          "operator": "is"
+        }
+      ],
+      "effects": [
+        {
+          "type": "stuck",
+          "parameters": [
+            "2",
+            "melee:touch"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_stuck.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "stuck",
+      "sort": "meta",
+      "cond_id": 18,
+      "use_failure": null,
+      "use_success": "combat_state_stuck_get",
+      "gain_cond": null,
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "wasting",
+          "parameters": [
+            "16"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_wasting.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "slug": "wasting",
+      "sort": "meta",
+      "cond_id": 24,
+      "use_failure": null,
+      "use_success": "combat_state_wasting_end",
+      "gain_cond": "combat_state_wasting_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    },
+    {
+      "modifiers": [],
+      "behaviors": {},
+      "category": "negative",
+      "effects": [
+        {
+          "type": "wild",
+          "parameters": [
+            "0.25",
+            "8"
+          ]
+        }
+      ],
+      "icon": "gfx/ui/icons/status/icon_wild.png",
+      "on_positive_status": "replaced",
+      "on_negative_status": "replaced",
+      "on_tech_use": "empty",
+      "slug": "wild",
+      "sort": "meta",
+      "cond_id": 26,
+      "use_failure": null,
+      "use_success": "combat_state_wild_end",
+      "gain_cond": "combat_state_wild_get",
+      "visuals": {
+        "animation": null,
+        "flip_axes": "",
+        "loop": 0
+      },
+      "sound": {
+        "sfx": "sfx_pulse",
+        "volume": 1.5
+      }
+    }
+  ]
+}
