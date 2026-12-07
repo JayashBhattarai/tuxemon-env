@@ -4,13 +4,23 @@ A headless Tuxemon battle environment for reinforcement learning and search. Eac
 
 ## Install
 
-From this project directory, using Python 3.10:
+Install the environment from PyPI using Python 3.10.
 
 ```bash
-python -m pip install .
+pip install tuxemon-env
 ```
 
 The package includes the engine and game data. You can run battles on CPU without a graphical Tuxemon installation, a server, or a deep learning framework.
+
+## Watch a battle in your terminal
+
+Save the standalone [play_tuxemon.py](https://raw.githubusercontent.com/JayashBhattarai/tuxemon-env/main/examples/play_tuxemon.py) in any folder. From that folder, run it with the same Python environment:
+
+```bash
+python play_tuxemon.py --seed 42
+```
+
+Two random agents play a level-50 3v3 battle. Each turn shows your selected move or switch and both teams’ HP. An asterisk marks the active monster. The final line reports the outcome, turn count, and reward. Change the seed for a different battle.
 
 ## Play an episode with Gymnasium
 
@@ -86,7 +96,7 @@ Branches use independent hidden chance and leave the live battle untouched. For 
 To compare against the five reference agents, install the benchmark extra. It adds PyTorch for the bundled frozen PPO policy.
 
 ```bash
-python -m pip install -e ".[benchmark]"
+python -m pip install "tuxemon-env[benchmark]"
 python -m tuxemon_env.reproduce --seed 42 --verify
 ```
 
