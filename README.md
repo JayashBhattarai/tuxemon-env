@@ -4,7 +4,7 @@ A headless Tuxemon battle environment for reinforcement learning and search. Eac
 
 ## Install
 
-From this project directory, using Python 3.8 through 3.11:
+From this project directory, using Python 3.10:
 
 ```bash
 python -m pip install .
