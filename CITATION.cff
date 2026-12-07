@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software if you use the environment."
 type: software
 title: "Tuxemon Env: Open-roster battles for reinforcement learning and search"
-version: 0.1.0
+version: 0.1.1
 repository-code: "https://github.com/JayashBhattarai/tuxemon-env"
 authors:
   - family-names: Bhattarai
