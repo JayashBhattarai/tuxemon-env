@@ -40,7 +40,7 @@ range_map = {
 }
 ELEMENTS = {
     p.stem: json.loads(p.read_text(encoding="utf-8"))
-    for p in (RAW.parents[1] / "element").glob("*.json")
+    for p in sorted((RAW.parents[1] / "element").glob("*.json"))
 }
 db = SimpleNamespace(database={"element": ELEMENTS})
 plague_defaults = dict(
