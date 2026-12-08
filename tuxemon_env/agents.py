@@ -23,6 +23,8 @@ def frozen_model():
 
 def choose(name, obs, side, rng, snapshot=None):
     mask = obs["action_mask"].astype(bool)
+    if name == "random":
+        return int(rng.choice(np.flatnonzero(mask))), 0
     if name == "damage_heuristic":
         moves = np.flatnonzero(mask[:6])
         if len(moves):

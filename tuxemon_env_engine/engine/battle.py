@@ -243,11 +243,16 @@ class BattleSimulator(CombatRules):
         self.action_queue.set_current_turn(self.turn)
         self.action_queue.autoclean_pending()
         self.restore_stranded_monsters()
+        if getattr(self, "choose_replacements", False) and self._request_replacements():
+            return
         for player in self.players:
             if not self.field_monsters.get_monsters(player) and player.party.alive:
                 candidate = player.team.active_monster
                 monster = Monster(candidate) if candidate else player.party.alive[0]
                 self.add_monster_into_play(self.session, player, monster)
+        self._prepare_active_monsters()
+
+    def _prepare_active_monsters(self):
         for monster in self.active_monsters:
             if monster.held_item:
                 monster.held_item.use(self.session, monster.get_owner(), monster, held=True)
@@ -258,6 +263,37 @@ class BattleSimulator(CombatRules):
             self.set_tech_hit(monster)
             monster.moves.recharge_moves()
         self._sync()
+
+    def _request_replacements(self):
+        vacancies = [
+            tuple(i for i, m in enumerate(player.monsters) if not m.is_fainted)
+            if not self.field_monsters.get_monsters(player) else ()
+            for player in self.all_players
+        ]
+        self.awaiting_replacement = any(vacancies) and not self.is_battle_over()
+        for player, indices in zip(self.all_players, vacancies):
+            player.team.replacement_indices = indices if self.awaiting_replacement else None
+        return self.awaiting_replacement
+
+    def _replace(self, actions):
+        for player, action in zip(self.all_players, actions):
+            indices = player.team.replacement_indices
+            if (indices and action not in indices) or (not indices and action is not None):
+                raise ValueError("Expected a living reserve or a waiting action")
+        token = ACTIVE_SESSION.set(self.session)
+        try:
+            for player, index in zip(self.all_players, actions):
+                if index is not None:
+                    self.add_monster_into_play(self.session, player, player.monsters[index])
+            for monster in list(self.active_monsters):
+                if monster.is_fainted:
+                    self.field_monsters.remove_monster(monster)
+                    self.action_queue.remove_monster_actions(monster)
+            self._sync()
+            if not self._request_replacements() and not self.is_battle_over():
+                self._prepare_active_monsters()
+        finally:
+            ACTIVE_SESSION.reset(token)
 
     def _check_party_hp(self):
         for monster in list(self.active_monsters):
@@ -335,6 +371,8 @@ class BattleSimulator(CombatRules):
             return "Battle is already over."
         teams = (self.team1, self.team2)
         actions = [a.value if isinstance(a, Action) else a for a in (team1_action, team2_action)]
+        if getattr(self, "awaiting_replacement", False):
+            return self._replace(actions)
         actors = [Monster(team.active_monster) if team.active_monster else None for team in teams]
         # Reject invalid move choices before mutating either side.
         for index, (actor, action) in enumerate(zip(actors, actions)):

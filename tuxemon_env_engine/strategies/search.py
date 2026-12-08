@@ -32,6 +32,9 @@ def action_key(action):
 
 def legal_actions(team):
     """A forced wait is represented explicitly so queued actions can still resolve."""
+    replacements = getattr(team, "replacement_indices", None)
+    if replacements is not None:
+        return [Action(True, i) for i in replacements] or [None]
     if team.active_monster is None:
         # Entry damage can KO a replacement before the next decision. The
         # official engine leaves that slot until the following HP check; wait.

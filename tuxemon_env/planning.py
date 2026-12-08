@@ -23,6 +23,12 @@ class StateSnapshot:
     def score(self):
         return outcome(self._battle)
 
+    @property
+    def phase(self):
+        if self.done:
+            return "finished"
+        return "replacement" if getattr(self._battle, "awaiting_replacement", False) else "turn"
+
     def legal_actions(self, side):
         return tuple(legal_slots(self._battle, side)) if not self.done else ()
 

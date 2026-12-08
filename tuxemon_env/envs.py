@@ -20,6 +20,7 @@ class CommandSpace(spaces.Discrete):
 
 
 class BattleParallelEnv(ParallelEnv):
+    choose_replacements = False
     metadata = {"name": "tuxemon_3v3_v0", "render_modes": [], "is_parallelizable": True}
     possible_agents = list(PLAYERS)
     render_mode = None
@@ -50,21 +51,35 @@ class BattleParallelEnv(ParallelEnv):
         if seed is not None:
             self._rng, _ = seeding.np_random(seed)
         pool = splits()[self.split]
-        index = options.get("fixture")
-        if index is None:
-            index = int(self._rng.integers(len(pool)))
-        if not 0 <= index < len(pool):
-            raise ValueError("Invalid roster fixture")
-        battle_seed = int(self._rng.integers(2**32))
-        self._session = Session(pool[index], battle_seed, self.split,
+        research_seed = options.get("research_seed")
+        if research_seed is None:
+            index = options.get("fixture")
+            if index is None:
+                index = int(self._rng.integers(len(pool)))
+            if not 0 <= index < len(pool):
+                raise ValueError("Invalid roster fixture")
+            roster_seed = pool[index]
+            battle_seed = int(self._rng.integers(2**32))
+        else:
+            if type(research_seed) is not int or options.get("fixture") is not None:
+                raise ValueError("research_seed requires an integer and excludes fixture")
+            index, roster_seed, battle_seed = None, research_seed, None
+        self._session = Session(roster_seed, battle_seed, self.split,
                                 level=options.get("level", self.level),
                                 teams=options.get("teams", self.teams))
+        self._session.battle.choose_replacements = self.choose_replacements
+        self._roster_seed, self._battle_seed = roster_seed, battle_seed
         self.agents = list(PLAYERS)
         self._fixture = index
         return self._observations(), self._infos()
 
     def _infos(self):
-        return {p: {"fixture": self._fixture, "level": self._session.battle.level} for p in PLAYERS}
+        battle = self._session.battle
+        return {p: {"fixture": self._fixture, "level": battle.level, "split": self.split,
+                    "roster_seed": self._roster_seed, "battle_seed": self._battle_seed,
+                    "phase": "replacement" if not self._session.done and getattr(battle, "awaiting_replacement", False)
+                    else "finished" if self._session.done else "turn"}
+                for p in PLAYERS}
 
     def _observations(self):
         observations = {p: observe(self._session.battle, i, self._session.done)
@@ -93,11 +108,12 @@ class BattleEnv(gym.Env):
     """Opponent callable takes its own observation and a private random.Random."""
     metadata = BattleParallelEnv.metadata
     render_mode = None
+    parallel_class = BattleParallelEnv
 
     def __init__(self, opponent=None, side=0, split="train", *, level=50, teams=None):
         if side not in (0, 1):
             raise ValueError("side must be 0 or 1")
-        self.parallel = BattleParallelEnv(split, level=level, teams=teams)
+        self.parallel = self.parallel_class(split, level=level, teams=teams)
         self.player, self.other = PLAYERS[side], PLAYERS[1-side]
         self.opponent = opponent or self._random_opponent
         self.action_space = self.parallel.action_space(self.player)
@@ -121,4 +137,15 @@ class BattleEnv(gym.Env):
             self.player: action, self.other: reply})
         p = self.player
         return self._obs[p], rewards[p], terms[p], truncs[p], info[p]
+
+
+class FactoryParallelEnv(BattleParallelEnv):
+    """Set-style singles with explicit, simultaneous replacement decisions."""
+    choose_replacements = True
+    metadata = {**BattleParallelEnv.metadata, "name": "tuxemon_factory_v1"}
+
+
+class FactoryEnv(BattleEnv):
+    parallel_class = FactoryParallelEnv
+    metadata = FactoryParallelEnv.metadata
 

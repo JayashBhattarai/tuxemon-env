@@ -91,9 +91,10 @@ def observe(battle, side, ended=False):
 
 class Session:
     def __init__(self, roster_seed, battle_seed, split="train", *, level=50, teams=None):
-        self.stream = random.Random(battle_seed)
+        roster_stream = random.Random(roster_seed)
+        self.stream = roster_stream if battle_seed is None else random.Random(battle_seed)
         # Sample teams independently of policy and live battle chance.
-        with chance(random.Random(roster_seed)):
+        with chance(roster_stream):
             data = create_sample_battle(level=level, items_enabled=False, teams=teams)
         self.battle = data.battle
         self.turn_cap = TURN_CAP

@@ -2,6 +2,8 @@
 
 A headless Tuxemon battle environment for reinforcement learning and search. Each player controls a team of three with one active monster. Both choose a command before the turn resolves. Techniques recharge while their user is active, and switching to the bench pauses their timers.
 
+Use `tuxemon_env:TuxemonFactory-v1` for Battle Factory singles with player-selected replacements (勝ち抜き). Use `tuxemon_env:TuxemonBattle-v0` to reproduce the historical automatic-replacement benchmark. The [environment guide](https://github.com/JayashBhattarai/tuxemon-env/blob/v1.0.0/docs/guide.md) covers both APIs, seeded research replays, search, and baseline selection. The game and its data come from [Tuxemon](https://github.com/Tuxemon/Tuxemon).
+
 ## Install
 
 Install the environment from PyPI using Python 3.10.
@@ -18,6 +20,7 @@ Save the standalone [play_tuxemon.py](https://raw.githubusercontent.com/JayashBh
 
 ```bash
 python play_tuxemon.py --seed 42
+python play_tuxemon.py --factory --seed 42
 ```
 
 Two random agents play a level-50 3v3 battle. Each turn shows your selected move or switch and both teams’ HP. An asterisk marks the active monster. The final line reports the outcome, turn count, and reward. Change the seed for a different battle.

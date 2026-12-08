@@ -1,4 +1,5 @@
 include NOTICE.md CITATION.cff
-recursive-include docs *.md
-include scripts/verify_upstream_port.py
+recursive-include docs *.md *.json
+recursive-include scripts *.py
+include examples/play_tuxemon.py
 recursive-include tests *.py *.json

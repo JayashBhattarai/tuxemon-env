@@ -1,0 +1,18 @@
+{
+  "revision": "32218080f3cbed628d1c5f1648eb01fbfcbca9f4",
+  "monster": {
+    "upstream": 411,
+    "bundled": 411,
+    "only_upstream": [],
+    "only_bundled": [],
+    "changed_source_records": [],
+    "changed_learnsets": []
+  },
+  "technique": {
+    "upstream": 274,
+    "bundled": 274,
+    "only_upstream": [],
+    "only_bundled": [],
+    "changed_source_records": []
+  }
+}
