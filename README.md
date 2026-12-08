@@ -2,7 +2,7 @@
 
 A headless Tuxemon battle environment for reinforcement learning and search. Each player controls a team of three with one active monster. Both choose a command before the turn resolves. Techniques recharge while their user is active, and switching to the bench pauses their timers.
 
-Use `tuxemon_env:TuxemonFactory-v1` for Battle Factory singles with player-selected replacements (勝ち抜き). Use `tuxemon_env:TuxemonBattle-v0` to reproduce the historical automatic-replacement benchmark. The [environment guide](https://github.com/JayashBhattarai/tuxemon-env/blob/v1.0.0/docs/guide.md) covers both APIs, seeded research replays, search, and baseline selection. The game and its data come from [Tuxemon](https://github.com/Tuxemon/Tuxemon).
+Use `tuxemon_env:TuxemonFactory-v1` for Battle Factory singles with player-selected replacements. Use `tuxemon_env:TuxemonBattle-v0` to reproduce the historical automatic-replacement benchmark. The [environment guide](https://github.com/JayashBhattarai/tuxemon-env/blob/v1.0.0/docs/guide.md) covers both APIs, seeded research replays, search, and baseline selection. The game and its data come from [Tuxemon](https://github.com/Tuxemon/Tuxemon).
 
 ## Install
 
