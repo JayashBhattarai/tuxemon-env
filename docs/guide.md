@@ -7,7 +7,7 @@
 | `TuxemonFactory-v1` | `FactoryEnv`, `FactoryParallelEnv` | The owner chooses a living reserve. The surviving opponent stays in. |
 | `TuxemonBattle-v0` | `BattleEnv`, `BattleParallelEnv` | The historical host automatically fills the vacancy. Use this for prior reference scores. |
 
-Both formats use open-roster 3v3 singles, one active monster per side, items off, and level 50 by default. Both support level 100 and custom teams. Techniques have recharge timers. A voluntary switch is a normal battle command and competes in the action queue. The Factory rule follows 勝ち抜き (set style). いれかえ (shift style) would additionally offer the surviving trainer a free switch when the opponent sends a replacement.
+Both formats use open-roster 3v3 singles, one active monster per side, items off, and level 50 by default. Both support level 100 and custom teams. Techniques have recharge timers. A voluntary switch is a normal battle command and competes in the action queue.
 
 ### What the original game does
 
